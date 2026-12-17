@@ -20,7 +20,7 @@ export function Hero() {
           <p className="text-sm font-medium text-muted-foreground">{site.name}</p>
 
           <h1 className="max-w-3xl text-balance text-4xl font-medium tracking-tight md:text-5xl lg:text-6xl">
-            AI products, built from idea to launch
+            Fullstack and AI product from idea to launch
           </h1>
 
           <p className="max-w-2xl text-balance text-base text-muted-foreground md:text-lg">
