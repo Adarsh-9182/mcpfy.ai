@@ -1,8 +1,8 @@
 export const site = {
   name: "Adarsh Bhardwaj",
   shortName: "Adarsh",
-  domain: "adarshbhardwaj.space",
-  url: "https://adarshbhardwaj.space",
+  domain: "adarsh-portfolio-next.vercel.app",
+  url: "https://adarsh-portfolio-next.vercel.app",
   tagline: "Fullstack + AI engineer",
   description:
     "Adarsh Bhardwaj is a fullstack and AI engineer, marketer and video creator. He builds agent systems for the two places a wrong answer costs you money and health — Paisa, NutriScan AI — plus Yetsy Studio, a native video editor, and the open tools underneath them.",
