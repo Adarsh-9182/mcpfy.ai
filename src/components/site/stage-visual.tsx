@@ -1,5 +1,4 @@
 import * as React from "react";
-import { site } from "@/lib/site";
 
 /* Height follows content — a fixed aspect left dead space under short mocks. */
 const panel =
@@ -50,18 +49,18 @@ export function StageVisual({ id }: { id: string }) {
         <div className={panel}>
           <Term
             lines={[
-              ["$ npx create-mcpfy-app"],
-              ["● installing the skill…", "ok"],
+              ["$ adarsh --whoami"],
+              ["● fullstack + AI engineer", "ok"],
             ]}
           />
           <div className={`${win} mt-3`}>
             <div className={winBar}>
               <span className="size-2 rounded-full bg-foreground/20" />
-              Assistant
+              Paisa · CFO
             </div>
             <div className="space-y-2 p-3">
               <div className="ml-auto w-[62%] rounded-lg rounded-br-sm bg-accent px-2.5 py-1.5 text-[10px]">
-                add a tool that charts monthly sales
+                why did revenue jump this month?
               </div>
               <div className="w-[78%] rounded-lg rounded-bl-sm border px-2.5 py-1.5">
                 <Bars n={3} w={[92, 74, 58]} />
@@ -75,12 +74,12 @@ export function StageVisual({ id }: { id: string }) {
       return (
         <div className={panel}>
           <div className={win}>
-            <div className={winBar}>Deployments</div>
+            <div className={winBar}>Shipped</div>
             <ul className="divide-y">
               {[
-                ["main", "Production", "ok"],
-                ["feat/tools", "Preview", "build"],
-                ["fix/auth", "Preview", "ok"],
+                ["askpaisaai.com", "Paisa", "ok"],
+                ["nutritiscan.com", "NutriScan AI", "ok"],
+                ["playdeck-arcade", "Playdeck", "ok"],
               ].map(([branch, env, st]) => (
                 <li key={branch} className="flex items-center gap-2 px-3 py-2">
                   <span
@@ -97,8 +96,8 @@ export function StageVisual({ id }: { id: string }) {
           <div className="mt-3">
             <Term
               lines={[
-                [`$ ${site.cli}`],
-                [`✔ live → my-server.${site.domain}/mcp`, "ok"],
+                ["$ git push origin main"],
+                ["✔ live → askpaisaai.com", "ok"],
               ]}
             />
           </div>
@@ -109,13 +108,13 @@ export function StageVisual({ id }: { id: string }) {
       return (
         <div className={panel}>
           <div className={win}>
-            <div className={winBar}>Publishing checks</div>
+            <div className={winBar}>Release checks</div>
             <ul className="divide-y">
               {[
-                ["Protocol & discovery", true],
-                ["Tool conformance", true],
-                ["Security & policy", true],
-                ["Domain / TLS / CSP", false],
+                ["Tests", true],
+                ["Typecheck", true],
+                ["Build", true],
+                ["Benchmarks", false],
               ].map(([label, ok]) => (
                 <li key={String(label)} className="flex items-center gap-2 px-3 py-2">
                   <span
@@ -133,7 +132,7 @@ export function StageVisual({ id }: { id: string }) {
             </ul>
           </div>
           <div className={`${win} mt-3`}>
-            <div className={winBar}>Submission pack</div>
+            <div className={winBar}>Evidence</div>
             <div className="flex gap-2 p-3">
               <span className="size-12 shrink-0 rounded-md border bg-background" />
               <div className="flex-1 pt-1">
@@ -148,7 +147,7 @@ export function StageVisual({ id }: { id: string }) {
       return (
         <div className={panel}>
           <div className={win}>
-            <div className={winBar}>Cloud Inspector</div>
+            <div className={winBar}>Inspector</div>
             <div className="p-3 font-mono text-[10px] leading-relaxed">
               <p className="text-muted-foreground">→ tools/call chart_sales</p>
               <p className="text-muted-foreground">← result 200</p>

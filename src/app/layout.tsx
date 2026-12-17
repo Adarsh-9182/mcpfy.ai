@@ -31,9 +31,20 @@ export const metadata: Metadata = {
   },
   description: site.description,
   keywords: [
-    "MCP", "Model Context Protocol", "MCP server", "MCP app",
-    "ChatGPT apps", "Claude connectors", "AI agents", "SDK", "deployment",
+    "Adarsh Bhardwaj",
+    "AI engineer",
+    "fullstack engineer",
+    "agent systems",
+    "AI agents",
+    "RAG",
+    "Paisa",
+    "NutriScan AI",
+    "Yetsy Studio",
+    "native video editor",
+    "portfolio",
   ],
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
   openGraph: {
     type: "website",
     url: site.url,
@@ -51,11 +62,15 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "Person",
   name: site.name,
   url: site.url,
+  email: `mailto:${site.email}`,
+  jobTitle: "Fullstack + AI engineer",
   description: site.description,
-  sameAs: [site.github, site.linkedin].filter((u) => u.startsWith("http")),
+  sameAs: [site.github, site.linkedin, site.x].filter((u) =>
+    u.startsWith("http"),
+  ),
 };
 
 export default function RootLayout({

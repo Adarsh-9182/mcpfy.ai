@@ -2,7 +2,6 @@ import { Check, Minus } from "lucide-react";
 import { FrameSection } from "./frame";
 import { Reveal } from "./reveal";
 import { comparisonRows } from "@/lib/content";
-import { site } from "@/lib/site";
 
 /**
  * The "build it by hand, or use the platform" table. Two columns of the same
@@ -14,12 +13,12 @@ export function Comparison() {
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-            Build by hand. Or with{" "}
-            <span className="font-serif italic font-normal">{site.name}</span>.
+            The demo. Or the{" "}
+            <span className="font-serif italic font-normal">system</span>.
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-            Every MCP server needs the same things around it. The only question
-            is how much of it you write yourself.
+            Every agent needs the same things underneath it. The only question
+            is how much of it you leave to the model.
           </p>
         </Reveal>
 
@@ -29,13 +28,13 @@ export function Comparison() {
               <thead>
                 <tr className="border-b border-border/60">
                   <th className="w-[18%] py-4 pr-6 font-mono text-[11px] font-normal uppercase tracking-[0.14em] text-muted-foreground">
-                    The job
+                    The hard part
                   </th>
                   <th className="w-[41%] px-6 py-4 font-mono text-[11px] font-normal uppercase tracking-[0.14em] text-muted-foreground">
-                    Without {site.name}
+                    The easy default
                   </th>
                   <th className="w-[41%] py-4 pl-6 font-mono text-[11px] font-normal uppercase tracking-[0.14em] text-foreground">
-                    With {site.name}
+                    How I build it
                   </th>
                 </tr>
               </thead>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/site/hero";
 import { LogoCloud } from "@/components/site/logo-cloud";
+import { HomeExperience } from "@/components/site/experience-section";
 import { Surfaces } from "@/components/site/surfaces";
 import { Comparison } from "@/components/site/comparison";
 import { Lifecycle } from "@/components/site/lifecycle";
@@ -20,6 +21,7 @@ export default function Home() {
     <>
       <Hero />
       <LogoCloud />
+      <HomeExperience />
       <Surfaces />
       <Comparison />
       <Lifecycle />
@@ -28,7 +30,7 @@ export default function Home() {
       <Testimonials />
       <Quickstart />
       <Resources />
-      <LogoCloud label="Our open source tools are used by developers at top companies" />
+      <LogoCloud label="Open source, tests and benchmarks behind the work" />
       <Faq />
       <FinalCta />
     </>

@@ -12,26 +12,26 @@ function Pill({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** Overlapping app-directory mock that sits in the right column. */
+/** Overlapping project-directory mock that sits in the right column. */
 function SurfacesVisual() {
   const connectors = [
-    { name: "Notion", desc: "Search, update and power workflows", on: true },
-    { name: "Slack", desc: "Send messages and fetch channel data", on: true },
-    { name: "Figma", desc: "Generate diagrams from Figma context", on: false },
-    { name: "Canva", desc: "Search, create and edit designs", on: false },
+    { name: "Paisa", desc: "Double-entry ledger + AI CFO", on: true },
+    { name: "NutriScan AI", desc: "Health agent, fails closed", on: true },
+    { name: "Yetsy Studio", desc: "Native video editor", on: true },
+    { name: "Tiko", desc: "Points where it says it will", on: true },
   ];
 
   return (
     <div className="relative aspect-[4/3.4] w-full overflow-hidden rounded-xl border bg-[linear-gradient(150deg,#eef2ff_0%,#f7fbe8_55%,#ececec_100%)] dark:bg-[linear-gradient(150deg,#1b1b20_0%,#16171a_55%,#121214_100%)]">
-      {/* connectors card */}
+      {/* projects card */}
       <div className="absolute left-[14%] top-[6%] w-[88%] rounded-lg border bg-card p-4 shadow-lg">
-        <p className="text-[15px] font-semibold">Connectors</p>
+        <p className="text-[15px] font-semibold">Selected systems</p>
         <p className="mt-1 text-[11px] leading-snug text-muted-foreground">
-          Unlock more when you connect remote and local tools.
+          A question enters at the top. The straight lines happen below.
         </p>
         <div className="mt-3 flex gap-1.5">
           <span className="rounded-md border px-2 py-0.5 text-[10px] text-muted-foreground">
-            Featured
+            Founding
           </span>
           <span className="rounded-md bg-accent px-2 py-0.5 text-[10px] font-medium">
             All
@@ -60,26 +60,26 @@ function SurfacesVisual() {
         </ul>
       </div>
 
-      {/* apps card overlapping below */}
+      {/* stack card overlapping below */}
       <div className="absolute left-[6%] top-[52%] w-[92%] rounded-lg border bg-card p-3 shadow-xl">
         <div className="flex items-center justify-between">
           <span className="text-[12px] font-semibold">
-            Apps{" "}
+            Stack{" "}
             <span className="rounded bg-accent px-1 py-px text-[8px] align-middle">
-              BETA
+              DAILY
             </span>
           </span>
           <span className="rounded-md border px-2 py-0.5 text-[9px] text-muted-foreground">
-            Search apps
+            TypeScript · Python
           </span>
         </div>
         <div className="mt-2 h-20 rounded-md bg-[linear-gradient(120deg,#3b82f6,#60a5fa_60%,#93c5fd)] p-2">
           <span className="text-[10px] font-medium text-white">
-            Edit with your tools
+            Fullstack + AI, from schema to interface
           </span>
         </div>
         <div className="mt-2 grid grid-cols-2 gap-1.5">
-          {["Photoshop", "Airtable", "AllTrails", "Apple Music"].map((a) => (
+          {["Next.js", "React Native", "PostgreSQL", "Anthropic"].map((a) => (
             <span
               key={a}
               className="flex items-center gap-1.5 rounded-md border bg-background px-2 py-1"
@@ -101,10 +101,11 @@ export function Surfaces() {
         <Reveal>
           <div>
             <h2 className="max-w-xl text-3xl font-medium tracking-tight md:text-4xl lg:text-[44px] lg:leading-[1.08]">
-              Your fastest path to the ChatGPT Apps Store and Claude Connectors.
+              Agent systems for the two places a wrong answer costs you money and health.
             </h2>
             <p className="mt-5 max-w-lg text-base text-muted-foreground">
-              One codebase. Every surface where users and agents already work.
+              One engineer. Every layer — from the supervisor that routes the
+              question to the deterministic engine underneath.
             </p>
 
             <div className="mt-10 flex flex-col gap-6">
@@ -123,10 +124,10 @@ export function Surfaces() {
             </div>
 
             <Link
-              href="/docs"
+              href="/work"
               className="mt-10 inline-flex h-12 items-center gap-2 rounded-full bg-foreground px-6 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
             >
-              Start building <ArrowRight className="size-4" />
+              See selected work <ArrowRight className="size-4" />
             </Link>
           </div>
         </Reveal>

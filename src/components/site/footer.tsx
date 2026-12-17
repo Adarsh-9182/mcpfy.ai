@@ -12,12 +12,11 @@ export function Footer() {
           <div className="flex flex-col gap-5">
             <Logo />
             <p className="text-[15px] text-muted-foreground">
-              © {new Date().getFullYear()} {site.name}, Inc. — All rights
-              reserved.
+              © {new Date().getFullYear()} {site.name}. All rights reserved.
             </p>
             <p className="max-w-xs text-[13px] leading-relaxed text-muted-foreground/80">
-              An original demo project built for practice. Not affiliated with,
-              or endorsed by, any existing company.
+              Fullstack + AI engineer, marketer and video creator. Building
+              agent systems for money and health.
             </p>
             <ThemeToggle className="mt-1 rounded-full" />
           </div>

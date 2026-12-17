@@ -1,331 +1,231 @@
 import type { PlatformPage } from "./platform";
 
-/** Standalone product pages, rendered with the same template as /platform/*. */
+/** Open-source libraries and the remaining product pages. Rendered with the same template as the founding projects. */
 export const productPages: Record<string, PlatformPage> = {
-  vibe: {
-    slug: "vibe",
-    navTitle: "Vibe",
-    badge: "vibe",
-    title: "Describe it. Watch it scaffold.",
+  harness: {
+    slug: "harness",
+    navTitle: "Harness",
+    badge: "Context workspace",
+    title: "A context workspace for Claude and ChatGPT.",
     subtitle:
-      "Say what your MCP app should do in plain language and watch the server, the tool schemas and the interactive views build themselves — then take the code and keep going.",
-    primaryCta: { label: "Start vibecoding", href: "/signup" },
-    secondaryCta: { label: "See an example", href: "/templates" },
-    wash: "from-lime-100 via-emerald-100 to-zinc-200 dark:from-lime-950 dark:via-emerald-950 dark:to-zinc-900",
-    stepsTitle: "From a sentence to a deployed server",
-    steps: [
-      { title: "Describe", desc: "Say what the app should do." },
-      { title: "Scaffold", desc: "Tools, schemas and views generated." },
-      { title: "Preview", desc: "Try it in the Inspector instantly." },
-      { title: "Deploy", desc: "Ship it from the same screen." },
-    ],
-    features: [
-      {
-        title: "Real code, not a black box",
-        desc: "Everything it generates is ordinary SDK code in your repository. Read it, edit it, or throw it away.",
-        visual: "build",
-      },
-      {
-        title: "Views included",
-        desc: "Interactive widgets are scaffolded alongside the tools that feed them, wired up and ready to render.",
-        visual: "iterate",
-      },
-      {
-        title: "Deploy from the prompt",
-        desc: "The same session that generated the server can ship it to a live endpoint.",
-        visual: "deploy",
-      },
-    ],
-    gridTitle: "What it can build",
-    grid: [
-      { title: "Data tools", desc: "Query a database behind a typed schema." },
-      { title: "API wrappers", desc: "Wrap an existing service as MCP tools." },
-      { title: "Chart widgets", desc: "Interactive views rendered inline." },
-      { title: "Workflows", desc: "Multi-step tools an agent can chain." },
-    ],
-    ctaTitle: "Build your first MCP app by describing it",
-  },
-  sdk: {
-    slug: "sdk",
-    navTitle: "mcpfy SDK",
-    badge: "open source",
-    title: "The fullstack MCP framework",
-    subtitle:
-      "One open-source SDK for TypeScript and Python: build MCP Apps for ChatGPT and Claude, MCP Servers for agents, and the clients that talk to them — with typed tools and native views.",
-    primaryCta: { label: "Read the docs", href: "/docs" },
-    secondaryCta: { label: "View on GitHub", href: "/docs" },
-    wash: "from-sky-100 via-blue-100 to-zinc-200 dark:from-sky-950 dark:via-blue-950 dark:to-zinc-900",
-    stepsTitle: "Everything the protocol needs, in one package",
-    steps: [
-      { title: "Scaffold", desc: "One command to a working server." },
-      { title: "Define", desc: "Typed tools, resources and prompts." },
-      { title: "Bind", desc: "Attach views directly to tools." },
-      { title: "Test", desc: "Inspector and evals built in." },
-    ],
-    features: [
-      {
-        title: "Typed tools",
-        desc: "Schemas are the contract with the model. Define them once and get validation, docs and client types for free.",
-        visual: "build",
-      },
-      {
-        title: "Native views",
-        desc: "Bind a component straight to a tool and it renders inside the host client, with full state.",
-        visual: "iterate",
-      },
-      {
-        title: "Servers, clients and agents",
-        desc: "The same package builds the server, the client that calls it, and an agent that orchestrates both.",
-        visual: "monitor",
-      },
-    ],
-    gridTitle: "TypeScript and Python, first class",
-    grid: [
-      { title: "Type-safe", desc: "End-to-end types from schema to client." },
-      { title: "Framework friendly", desc: "Drop into Express, FastAPI or Hono." },
-      { title: "MIT licensed", desc: "Open from day one, no lock-in." },
-      { title: "Self-hostable", desc: "Run it anywhere, cloud optional." },
-    ],
-    ctaTitle: "Start building with the open SDK",
-  },
-  inspector: {
-    slug: "inspector",
-    navTitle: "Inspector",
-    badge: "inspector",
-    title: "See exactly what the model saw",
-    subtitle:
-      "An open-source debugger for MCP servers: invoke tools, read raw JSON-RPC, browse resources, test prompts and preview widgets — hosted, local, or self-hosted with Docker.",
-    primaryCta: { label: "Open the Inspector", href: "/signup" },
-    secondaryCta: { label: "Run it locally", href: "/docs" },
-    wash: "from-indigo-100 via-slate-100 to-zinc-200 dark:from-indigo-950 dark:via-slate-900 dark:to-zinc-900",
-    stepsTitle: "A real debugger for a real protocol",
-    steps: [
-      { title: "Connect", desc: "Point it at any MCP endpoint." },
-      { title: "Call", desc: "Invoke tools with real arguments." },
-      { title: "Read", desc: "Every frame, in and out." },
-      { title: "Fix", desc: "Replay the call after each change." },
-    ],
-    features: [
-      {
-        title: "Protocol-level logging",
-        desc: "Timestamped JSON-RPC frames you can expand, copy and diff between runs.",
-        visual: "iterate",
-      },
-      {
-        title: "Widget preview",
-        desc: "Render interactive views exactly as the host client will, with host APIs emulated.",
-        visual: "build",
-      },
-      {
-        title: "Runs anywhere",
-        desc: "Use it hosted, from the CLI against localhost, or self-hosted behind your own network.",
-        visual: "deploy",
-      },
-    ],
-    gridTitle: "Everything you need to debug MCP",
-    grid: [
-      { title: "Tool testing", desc: "Arbitrary arguments, instant results." },
-      { title: "Resource browsing", desc: "Inspect what you actually expose." },
-      { title: "Prompt testing", desc: "Exercise prompts in isolation." },
-      { title: "Open source", desc: "MIT licensed and self-hostable." },
-    ],
-    ctaTitle: "Debug your MCP server properly",
-  },
-  cloud: {
-    slug: "cloud",
-    navTitle: "Cloud",
-    badge: "mcpfy cloud",
-    title: "The platform for everything after the code",
-    subtitle:
-      "Deploy from GitHub in minutes, watch every tool call with MCP-native analytics, and ship your server to any AI client — one pipeline covering the whole MCP lifecycle.",
-    primaryCta: { label: "Start deploying", href: "/signup" },
-    secondaryCta: { label: "See pricing", href: "/pricing" },
+      "Build a brief in your browser with a goal, references, and an output format. Browse 500 professions and take the brief to Claude or ChatGPT. The local app connects your accounts for chat and keeps each conversation's context when you switch models.",
+    primaryCta: { label: "Open the web workspace", href: "https://context-harness-web.vercel.app/" },
+    secondaryCta: { label: "View on GitHub", href: "https://github.com/Adarsh-9182/context-harness" },
     wash: "from-zinc-100 via-sky-100 to-zinc-200 dark:from-zinc-900 dark:via-sky-950 dark:to-zinc-900",
-    stepsTitle: "One pipeline, end to end",
+    stepsTitle: "A brief, not a blank prompt",
     steps: [
-      { title: "Deploy", desc: "GitHub-native builds in seconds." },
-      { title: "Test", desc: "Cross-client suites gate the merge." },
-      { title: "Observe", desc: "MCP-native analytics and replay." },
-      { title: "Publish", desc: "Checks and a submission pack." },
+      { title: "Write", desc: "Set a goal, references and an output format." },
+      { title: "Browse", desc: "Pick from 500 professions for a starting frame." },
+      { title: "Carry", desc: "Take the brief straight into Claude or ChatGPT." },
+      { title: "Continue", desc: "The local app keeps context when you switch models." },
     ],
     features: [
       {
-        title: "Deploys that feel like web apps",
-        desc: "Connect a repository once and every push ships. Watch each build move through cloning, analysis, build, deploy and health checks live \u2014 then promote, redeploy or roll back from the same table.",
-        visual: "deploy",
-      },
-      {
-        title: "A live endpoint for every branch",
-        desc: "Every branch gets its own MCP URL, so a reviewer can point a real client at the change before it merges. Watch paths and branch allow lists keep monorepos from deploying on every commit.",
+        title: "A structured brief",
+        desc: "A goal, the references that matter, and the output format you want — built in the browser before a single prompt is sent, so the model starts with context instead of guesswork.",
         visual: "build",
       },
       {
-        title: "Confidence before release",
-        desc: "Suites describe scenarios, prompts and expected behaviour, then run your tools across clients and models with a model judge scoring every combination \u2014 so a regression in one client never reaches production.",
+        title: "Five hundred professions",
+        desc: "Browse 500 professions and borrow the frame that fits the task, then take the brief into Claude or ChatGPT.",
         visual: "iterate",
       },
       {
-        title: "Visibility after release",
-        desc: "Every request through the gateway, refreshed in seconds: status, client, method and duration, with volume, latency and error-rate charts and optional payload capture when you need the full body.",
-        visual: "monitor",
+        title: "Context that survives a model switch",
+        desc: "The local app connects your accounts for chat and keeps each conversation's context when you move between models.",
+        visual: "deploy",
+      },
+    ],
+    frameworks: {
+      title: "Built with",
+      desc: "The stack behind the workspace.",
+      items: ["TypeScript", "Next.js", "React", "PGlite", "Vercel"],
+      note: "Web workspace + local beta.",
+      link: { label: "View the repository", href: "https://github.com/Adarsh-9182/context-harness" },
+    },
+    gridTitle: "What Harness does",
+    grid: [
+      { title: "Structured briefs", desc: "Goal, references and output format in one place." },
+      { title: "500 professions", desc: "A starting frame for the task at hand." },
+      { title: "Claude & ChatGPT", desc: "Take the brief straight into either chat." },
+      { title: "Local context", desc: "Connected accounts, context kept across models." },
+    ],
+    stats: [
+      { value: "500", label: "professions to start a brief from." },
+      { value: "2", label: "surfaces — a web workspace and a local beta app." },
+      { value: "1", label: "brief carried across Claude and ChatGPT." },
+    ],
+    ctaTitle: "Start with a brief instead of a blank prompt.",
+  },
+  "agent-framework": {
+    slug: "agent-framework",
+    navTitle: "agent-framework",
+    badge: "Open source library",
+    title: "Agents that cannot invent a fact.",
+    subtitle:
+      "The grounding machinery from Paisa, generalised into a library: a tool registry that keeps each function beside the schema the model reads, an orchestrator that routes every call through itself, and a verifier that rejects any answer stating a figure no tool returned.",
+    primaryCta: { label: "View on GitHub", href: "https://github.com/Adarsh-9182/agent-framework" },
+    secondaryCta: { label: "See Paisa", href: "/work/paisa" },
+    wash: "from-sky-100 via-blue-100 to-zinc-200 dark:from-sky-950 dark:via-blue-950 dark:to-zinc-900",
+    stepsTitle: "Three pieces, one rule",
+    steps: [
+      { title: "Register", desc: "Each function sits beside the schema the model reads." },
+      { title: "Route", desc: "Every call goes through the orchestrator, so every invocation is recorded." },
+      { title: "Verify", desc: "Any answer stating a figure no tool returned is rejected." },
+      { title: "Repeat", desc: "A regression test guards the edge that slipped through." },
+    ],
+    features: [
+      {
+        title: "A tool registry and an orchestrator",
+        desc: "The registry keeps each function beside the schema the model reads. The orchestrator routes every call through itself so each invocation is recorded — no side doors around the record.",
+        visual: "build",
       },
       {
-        title: "Replay the whole conversation",
-        desc: "Sessions group every interaction into one timeline \u2014 initialization, tool listing, calls and errors \u2014 classified by goal and outcome, filterable by client, country and tool activity, and deep-linkable from any analytics card.",
+        title: "A verifier that says no",
+        desc: "The verifier rejects any answer stating a figure no tool returned. No figure leaves an answer without a tool output behind it.",
         visual: "publish",
       },
-    ],
-    capabilityGroupsTitle: "Everything mcpfy Cloud handles for you",
-    capabilityGroupsSubtitle:
-      "The full surface area of the platform, grouped the way you actually work through it.",
-    capabilityGroups: [
       {
-        name: "Build & deploy",
-        items: [
-          {
-            title: "Creating servers",
-            desc: "Start from a template, scaffold with the SDK, or connect a repository you already have.",
-          },
-          {
-            title: "Connect an existing server",
-            desc: "Already hosted somewhere else? Point mcpfy at the endpoint and keep the analytics, testing and publishing.",
-          },
-          {
-            title: "Deployments",
-            desc: "Cloning, analysing, building, deploying and health checks \u2014 each step streamed live, with build and runtime logs per deploy.",
-          },
-          {
-            title: "Build & runtimes",
-            desc: "Node and Python detected from your lockfile, or any Dockerfile. npm, pnpm, yarn and bun are picked up automatically.",
-          },
-          {
-            title: "Environment variables",
-            desc: "Per-environment secrets, pasted straight from a .env file, scoped so previews never touch production credentials.",
-          },
-          {
-            title: "Domains",
-            desc: "A free slug URL out of the box, custom domains by CNAME, and TLS certificates provisioned on verification.",
-          },
-          {
-            title: "Server settings",
-            desc: "Override build and start commands, set watch paths for monorepos, restrict which branches deploy, and hold on CI.",
-          },
-        ],
-      },
-      {
-        name: "Monitoring",
-        items: [
-          {
-            title: "Usage & traffic",
-            desc: "Request volume, latency percentiles and error rate over time, with related failures grouped into single issues.",
-          },
-          {
-            title: "Sessions",
-            desc: "Browse and replay whole conversations, with goals and outcomes classified for you and manual overrides when they are wrong.",
-          },
-          {
-            title: "Gateway requests",
-            desc: "The raw event stream: status, session, client, method and duration, filterable and refreshed every few seconds.",
-          },
-          {
-            title: "Runtime logs",
-            desc: "stdout and stderr streamed from the running deployment, searchable and scoped to the environment you are viewing.",
-          },
-        ],
-      },
-      {
-        name: "Testing",
-        items: [
-          {
-            title: "Test suites",
-            desc: "Scenarios and expected behaviour, executed across MCP clients and LLM models with pass or fail recorded per combination.",
-          },
-          {
-            title: "Model-judged results",
-            desc: "A judge scores each response, so you catch the client- or model-specific regressions a status code would miss.",
-          },
-          {
-            title: "Run history",
-            desc: "Every run kept, so you can see exactly which change broke which tool in which client.",
-          },
-        ],
-      },
-      {
-        name: "Distribution",
-        items: [
-          {
-            title: "Connecting clients",
-            desc: "One-click setup for Cursor, VS Code, Claude Desktop and Code, and the CLI agents \u2014 or copy the config for anything else.",
-          },
-          {
-            title: "Public chat",
-            desc: "Turn the server into something anyone can try from a browser, with no MCP client installed.",
-          },
-          {
-            title: "Branding & SEO",
-            desc: "Custom title, description, starter questions and an OG image, with a search preview before you share the link.",
-          },
-        ],
-      },
-      {
-        name: "Publish",
-        items: [
-          {
-            title: "Publish checks",
-            desc: "An audit of protocol compliance, initialization, tool schemas, error handling and metadata, scored by category.",
-          },
-          {
-            title: "End-to-end checks",
-            desc: "Your server exercised live inside ChatGPT and Claude, confirming tools actually run and widgets actually render.",
-          },
-          {
-            title: "Guided fixes",
-            desc: "Every failure comes with how to fix it \u2014 copy the prompt, or let the GitHub integration open the change for you.",
-          },
-          {
-            title: "Submission pack",
-            desc: "Listing copy, per-tool justifications, reviewer test cases, screenshots and a demo video, generated for the directories.",
-          },
-        ],
-      },
-      {
-        name: "Organisation",
-        items: [
-          {
-            title: "Team",
-            desc: "Invite the people who ship with you and keep every server under one organisation.",
-          },
-          {
-            title: "Roles & permissions",
-            desc: "Decide who can deploy, who can change secrets and who can only read the analytics.",
-          },
-          {
-            title: "GitHub integration",
-            desc: "Install the app once. Webhooks handle the pushes, the checks and the branch previews from there.",
-          },
-          {
-            title: "API keys & authentication",
-            desc: "Bearer-token API keys for the REST API, CLI login for your terminal, and OAuth for the servers that need it.",
-          },
-          {
-            title: "Billing & plans",
-            desc: "Usage-based pricing with per-plan limits on projects, requests, retention and seats.",
-          },
+        title: "Writing it standalone paid for itself",
+        desc: "The first test found that the original searched tool output as one string, so ₹26 counted as grounded by a balance of ₹32,42,600 — a wrong number verified as correct. The fix went back into Paisa.",
+        visual: "iterate",
+        bullets: [
+          "Found: single-string search let ₹26 match inside ₹32,42,600",
+          "Fixed in the library and back-ported into Paisa",
+          "22 tests guard the grounding path",
         ],
       },
     ],
-    gridTitle: "Built for MCP traffic, not generic HTTP",
+    frameworks: {
+      title: "Built with",
+      desc: "Small, typed, and tested.",
+      items: ["TypeScript", "Anthropic API", "Vitest"],
+      note: "22 tests. Extracted from Paisa.",
+      link: { label: "View the repository", href: "https://github.com/Adarsh-9182/agent-framework" },
+    },
+    gridTitle: "The grounding path",
     grid: [
-      { title: "Builds", desc: "TypeScript, Python or a Dockerfile." },
-      { title: "Previews", desc: "A live endpoint per branch." },
-      { title: "Auth", desc: "OAuth 2.1, API keys and bearer tokens." },
-      { title: "Scale", desc: "Multi-region, cold-start prevention." },
-      { title: "Retention", desc: "Up to unlimited analytics history." },
-      { title: "Rollback", desc: "Promote any past deploy in one click." },
-      { title: "Payloads", desc: "Optional full request and response capture." },
-      { title: "Notifications", desc: "Email on failed deploys, by default." },
+      { title: "Tool registry", desc: "Each function beside the schema the model reads." },
+      { title: "Orchestrator", desc: "Every call routed through one recorded path." },
+      { title: "Verifier", desc: "Rejects figures that no tool returned." },
+      { title: "Regression tests", desc: "The ₹26 substring bug is now a test." },
     ],
-    ctaTitle: "Ship your MCP server on mcpfy Cloud",
+    stats: [
+      { value: "22", label: "tests in the extracted library." },
+      { value: "₹26", label: "the wrong number the first test found hiding inside ₹32,42,600." },
+      { value: "2", label: "codebases fixed — the library and Paisa." },
+    ],
+    ctaTitle: "Ground your agents in tool output, not vibes.",
+  },
+  "cited-retrieval": {
+    slug: "cited-retrieval",
+    navTitle: "cited-retrieval",
+    badge: "Open source library",
+    title: "Retrieval you can cite, and that answers the same way twice.",
+    subtitle:
+      "Retrieval for corpora where being wrong is expensive and being unreproducible is unacceptable — tax provisions, filings, contract terms. Every passage carries its source and the date it was last verified.",
+    primaryCta: { label: "View on GitHub", href: "https://github.com/Adarsh-9182/rag-financial-assistant" },
+    secondaryCta: { label: "Read the playbook", href: "/playbook" },
+    wash: "from-indigo-100 via-slate-100 to-zinc-200 dark:from-indigo-950 dark:via-slate-900 dark:to-zinc-900",
+    stepsTitle: "Retrieval for answers that have to hold",
+    steps: [
+      { title: "Curate", desc: "A corpus of hundreds of passages, each with its source." },
+      { title: "Score", desc: "Field-weighted scoring with BM25 breaking ties." },
+      { title: "Date", desc: "Every passage carries the date it was last verified." },
+      { title: "Cite", desc: "The same question returns the same passages, inspectable in CI." },
+    ],
+    features: [
+      {
+        title: "Source and date on every passage",
+        desc: "Every passage carries its source and the date it was last verified, because a correct answer drawn from a stale document is still wrong.",
+        visual: "publish",
+      },
+      {
+        title: "Field-weighted BM25",
+        desc: "Field-weighted scoring with BM25 breaking ties, so ranking is deterministic and every choice can be explained.",
+        visual: "build",
+      },
+      {
+        title: "Deliberately not embeddings",
+        desc: "For a curated corpus of hundreds of passages, the same question returning the same passages — inspectable when a result looks wrong, and pinnable in CI — is worth more than the recall. Embeddings earn their cost when keyword overlap stops working; below that they buy variance.",
+        visual: "iterate",
+      },
+    ],
+    frameworks: {
+      title: "Built with",
+      desc: "Zero dependencies, tested in the open.",
+      items: ["TypeScript", "BM25", "Vitest"],
+      note: "12 tests. Zero dependencies.",
+      link: { label: "View the repository", href: "https://github.com/Adarsh-9182/rag-financial-assistant" },
+    },
+    gridTitle: "Built for citation",
+    grid: [
+      { title: "Source on every passage", desc: "A result without a source is not a result." },
+      { title: "Verified date", desc: "Stale documents are labelled as stale." },
+      { title: "BM25 tie-breaking", desc: "Deterministic ranking, every run." },
+      { title: "CI-pinnable", desc: "Pin the expected passages and fail on drift." },
+    ],
+    stats: [
+      { value: "12", label: "tests covering ranking, citations and dates." },
+      { value: "0", label: "dependencies." },
+      { value: "1", label: "answer for the same question, every time." },
+    ],
+    ctaTitle: "Retrieval that can show its sources.",
+  },
+  "mcpfy-inspector": {
+    slug: "mcpfy-inspector",
+    navTitle: "MCPfy Inspector",
+    badge: "Developer tool",
+    title: "MCP server debugging, made visible.",
+    subtitle:
+      "A tool for developers building on the Model Context Protocol: connect to a running MCP server, see the tools it actually exposes, call them, and read what comes back. Shipped during the MCPfy.ai internship.",
+    primaryCta: { label: "Open the Inspector", href: "https://mcpfy-inspector.vercel.app" },
+    secondaryCta: { label: "Read the playbook", href: "/playbook" },
+    wash: "from-slate-100 via-indigo-100 to-zinc-200 dark:from-slate-900 dark:via-indigo-950 dark:to-zinc-900",
+    stepsTitle: "See exactly what the server exposes",
+    steps: [
+      { title: "Connect", desc: "Point the Inspector at a running MCP server." },
+      { title: "Inspect", desc: "See the tools it actually exposes, schemas included." },
+      { title: "Call", desc: "Invoke tools with real arguments." },
+      { title: "Read", desc: "Read exactly what comes back." },
+    ],
+    features: [
+      {
+        title: "The tools it actually exposes",
+        desc: "Connect to a running MCP server and see the tools it actually exposes, not just the ones its README claims.",
+        visual: "iterate",
+      },
+      {
+        title: "Call them and read what comes back",
+        desc: "Most MCP bugs are not in the model — they are a schema that does not match the handler, or a tool that silently returns nothing. Inspecting calls and results makes that visible instead of leaving it to be inferred from an agent behaving oddly.",
+        visual: "build",
+      },
+      {
+        title: "Built during the internship",
+        desc: "Shipped while working as an AI Engineer at MCPfy.ai, alongside the company's website design and MCP-based developer tooling.",
+        visual: "deploy",
+      },
+    ],
+    frameworks: {
+      title: "Built with",
+      desc: "The stack behind the Inspector.",
+      items: ["TypeScript", "Next.js", "Model Context Protocol", "Vercel"],
+      note: "Shipped during the MCPfy.ai internship · 2026.",
+      link: { label: "Open the Inspector", href: "https://mcpfy-inspector.vercel.app" },
+    },
+    gridTitle: "What the Inspector shows",
+    grid: [
+      { title: "Tool list", desc: "The tools a server actually exposes." },
+      { title: "Schemas", desc: "Inputs the handler expects, visible before the call." },
+      { title: "Calls", desc: "Invoke tools with real arguments." },
+      { title: "Results", desc: "The exact payload that comes back." },
+    ],
+    stats: [
+      { value: "2026", label: "shipped during the MCPfy.ai internship." },
+      { value: "MCP", label: "the protocol it was built to debug." },
+      { value: "1", label: "live tool for developers building MCP servers." },
+    ],
+    ctaTitle: "Stop inferring MCP bugs from an agent behaving oddly.",
   },
 };
 

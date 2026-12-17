@@ -3,11 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 import { FrameSection } from "./frame";
 import { Reveal } from "./reveal";
 import { officialServers, docsGroups } from "@/lib/content";
-import { site } from "@/lib/site";
 
 /**
- * The servers we run ourselves, plus the documentation entry points — the
- * last thing on the page, for readers who are ready to go and read something.
+ * The two fastest ways to reach me, plus the site index.
  */
 export function Resources() {
   return (
@@ -16,11 +14,11 @@ export function Resources() {
         <div className="py-16 md:py-24">
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl">
-              Official {site.name} MCP servers
+              Find me elsewhere
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-              We run the platform through the protocol too. Point a client at
-              either endpoint and drive {site.name} from your agent.
+              Email is the fastest way to reach me. The code, the demos and
+              the rest of the links live below.
             </p>
           </Reveal>
 
@@ -46,7 +44,7 @@ export function Resources() {
         <div className="py-16 md:py-24">
           <Reveal>
             <h2 className="text-2xl font-medium tracking-tight md:text-3xl">
-              Documentation
+              Explore
             </h2>
           </Reveal>
           <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-16">
@@ -61,6 +59,9 @@ export function Resources() {
                       <li key={link.label}>
                         <Link
                           href={link.href}
+                          {...(link.href.startsWith("http")
+                            ? { target: "_blank", rel: "noreferrer" }
+                            : {})}
                           className="group inline-flex items-center gap-1 text-[14px]"
                         >
                           <span className="underline underline-offset-2 decoration-border group-hover:decoration-foreground">

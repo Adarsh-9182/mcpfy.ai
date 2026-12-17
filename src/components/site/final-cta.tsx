@@ -16,9 +16,9 @@ function Pill({ children, href }: { children: React.ReactNode; href: string }) {
   );
 }
 
-const templates = [
-  { prompt: "Chart the monthly sales data", name: "Chart Builder" },
-  { prompt: "Draw the user signup flow", name: "Diagram Builder" },
+const projects = [
+  { prompt: "AI health agent, fails closed", name: "NutriScan AI" },
+  { prompt: "Double-entry ledger + AI CFO", name: "Paisa" },
 ];
 
 export function FinalCta() {
@@ -32,73 +32,77 @@ export function FinalCta() {
         <div className="rounded-2xl border bg-background/80 p-6 backdrop-blur-md md:p-10">
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-              Begin your MCP journey in the fastest way
+              Let&apos;s build something that holds up
             </h2>
           </Reveal>
 
           <div className="mt-12 grid divide-y divide-border/60 md:grid-cols-3 md:divide-x md:divide-y-0">
-            {/* From a Git repository */}
+            {/* Currently building */}
             <Reveal>
               <div className="flex h-full flex-col gap-5 px-0 pb-8 md:px-6 md:pb-0">
                 <div>
-                  <p className="text-[17px] font-medium">From a Git repository</p>
+                  <p className="text-[17px] font-medium">Currently building</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
-                    Already have an MCP server on GitHub? Deploy it with one click.
+                    Two companies from zero, and a context workspace for
+                    Claude and ChatGPT.
                   </p>
                 </div>
                 <div className="flex-1 rounded-lg border bg-card p-3">
-                  {["mcpfy/chart-server", "mcpfy/postgres-mcp", "acme/internal-tools"].map(
-                    (repo) => (
-                      <div
-                        key={repo}
-                        className="flex items-center gap-2 rounded-md px-2 py-2 transition-colors hover:bg-accent"
-                      >
-                        <GithubIcon className="size-4 shrink-0" />
-                        <span className="truncate font-mono text-[11px]">{repo}</span>
-                        <span className="ml-auto rounded-full border px-2 py-0.5 text-[10px] text-muted-foreground">
-                          Import
-                        </span>
-                      </div>
-                    ),
-                  )}
+                  {[
+                    "askpaisaai.com",
+                    "nutritiscan.com",
+                    "context-harness-web.vercel.app",
+                  ].map((repo) => (
+                    <div
+                      key={repo}
+                      className="flex items-center gap-2 rounded-md px-2 py-2 transition-colors hover:bg-accent"
+                    >
+                      <GithubIcon className="size-4 shrink-0" />
+                      <span className="truncate font-mono text-[11px]">{repo}</span>
+                      <span className="ml-auto rounded-full border px-2 py-0.5 text-[10px] text-muted-foreground">
+                        Live
+                      </span>
+                    </div>
+                  ))}
                 </div>
-                <Pill href="/docs">Connect GitHub</Pill>
+                <Pill href="/work">See all work</Pill>
               </div>
             </Reveal>
 
-            {/* Vibecode */}
+            {/* Open to */}
             <Reveal delay={0.08}>
               <div className="flex h-full flex-col gap-5 px-0 py-8 md:px-6 md:py-0">
                 <div>
-                  <p className="text-[17px] font-medium">Vibecode your MCP App</p>
+                  <p className="text-[17px] font-medium">Open to roles &amp; contract</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
-                    Describe what you want. Watch your MCP server and widgets
-                    scaffold in front of you.
+                    AI engineering, fullstack and agent work — from zero to
+                    shipped, in the product and in the demos.
                   </p>
                 </div>
                 <div className="relative flex-1 rounded-lg border bg-card p-3">
                   <p className="text-[13px] text-muted-foreground">
-                    Make me an MCP server for my Postgres database
+                    AI engineering · fullstack · agents · contract
                   </p>
                   <span className="absolute bottom-3 right-3 grid size-8 place-items-center rounded-full bg-foreground text-background">
                     <ArrowUp className="size-4" />
                   </span>
                 </div>
-                <Pill href="/docs">Start vibecoding</Pill>
+                <Pill href="/contact">Get in touch</Pill>
               </div>
             </Reveal>
 
-            {/* From a template */}
+            {/* Selected work */}
             <Reveal delay={0.16}>
               <div className="flex h-full flex-col gap-5 px-0 pt-8 md:px-6 md:pt-0">
                 <div>
-                  <p className="text-[17px] font-medium">From a template</p>
+                  <p className="text-[17px] font-medium">Selected work</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
-                    Pick one of our templates and start from a known-good scaffold.
+                    Twelve systems, one rule: nothing is assumed that can be
+                    measured.
                   </p>
                 </div>
                 <div className="grid flex-1 grid-cols-2 gap-3">
-                  {templates.map((t) => (
+                  {projects.map((t) => (
                     <div
                       key={t.name}
                       className="overflow-hidden rounded-lg border bg-card"
@@ -121,7 +125,7 @@ export function FinalCta() {
                     </div>
                   ))}
                 </div>
-                <Pill href="/templates">Browse templates</Pill>
+                <Pill href="/work">Browse the work</Pill>
               </div>
             </Reveal>
           </div>

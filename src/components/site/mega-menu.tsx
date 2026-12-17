@@ -66,7 +66,7 @@ export function PlatformMenu() {
   return (
     <div className="grid w-[900px] grid-cols-[1fr_298px]">
       {/* headers */}
-      <GroupLabel>Cloud</GroupLabel>
+      <GroupLabel>Selected projects</GroupLabel>
       <GroupLabel>
         <span className="border-l pl-5 -ml-5 block">Open source</span>
       </GroupLabel>

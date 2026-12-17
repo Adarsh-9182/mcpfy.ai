@@ -10,30 +10,34 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="August 2026">
       <section>
-        <h2>What we collect</h2>
+        <h2>What this site collects</h2>
         <p>
-          A demonstration site collects very little. In a production deployment
-          this section would describe account data, usage telemetry, and any
-          cookies set by analytics providers.
+          This is a personal portfolio site, and it collects as little as
+          possible. There are no accounts, no analytics scripts and no tracking
+          pixels.
         </p>
         <ul>
-          <li>Account details you provide when signing up.</li>
-          <li>Usage metrics such as tool-call volume and latency.</li>
-          <li>Cookie preferences stored locally in your browser.</li>
+          <li>Your theme choice and cookie-banner preference, stored locally in your browser.</li>
+          <li>No names, emails or messages are stored on this site — the contact form opens your own email app.</li>
+          <li>Hosting logs from the infrastructure provider may record standard request data such as IP address and browser type.</li>
         </ul>
       </section>
       <section>
-        <h2>How we use it</h2>
+        <h2>How it is used</h2>
         <p>
-          To operate the service, diagnose failures, and improve reliability. We
-          would not sell personal data to third parties.
+          Local preferences are only used to render the site the way you chose.
+          Nothing is sold, shared or used to build a profile.
         </p>
       </section>
       <section>
         <h2>Your choices</h2>
         <p>
-          You can decline non-essential cookies from the banner, and request
-          deletion of your data at any time.
+          Clear this site&apos;s data in your browser to remove the stored
+          preferences. For any privacy question, email{" "}
+          <a href="mailto:adarshbhardwaj9182@gmail.com">
+            adarshbhardwaj9182@gmail.com
+          </a>
+          .
         </p>
       </section>
     </LegalPage>

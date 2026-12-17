@@ -54,8 +54,8 @@ export function TemplateGallery() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search templates"
-              aria-label="Search templates"
+              placeholder="Search projects"
+              aria-label="Search projects"
               className="h-10 w-full rounded-lg border bg-card/40 pl-9 pr-3 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground/30"
             />
           </div>
@@ -63,53 +63,72 @@ export function TemplateGallery() {
 
         {filtered.length === 0 ? (
           <p className="mt-16 text-center text-sm text-muted-foreground">
-            No templates match “{query}”.
+            No projects match “{query}”.
           </p>
         ) : (
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {filtered.map((t) => (
-              <div
-                key={t.name}
-                className="group flex flex-col rounded-xl border bg-card/40 p-5 transition-colors hover:bg-card"
-              >
-                <div className="mb-5 h-28 rounded-lg border bg-background/60 bg-grid" />
-                <div className="flex items-start justify-between gap-3">
-                  <p className="text-sm font-medium">{t.name}</p>
-                  <span className="rounded-md border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
-                    {t.category}
-                  </span>
-                </div>
-                <p className="mt-2 flex-1 text-[13px] leading-relaxed text-muted-foreground">
-                  {t.desc}
-                </p>
-                <div className="mt-4 flex flex-wrap gap-1.5">
-                  {t.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-md bg-muted px-2 py-0.5 font-mono text-[10px] text-muted-foreground"
-                    >
-                      {tag}
+            {filtered.map((t) => {
+              const external = t.repo ?? t.live;
+              return (
+                <div
+                  key={t.name}
+                  className="group flex flex-col rounded-xl border bg-card/40 p-5 transition-colors hover:bg-card"
+                >
+                  <Link
+                    href={`/work/${t.slug}`}
+                    className="mb-5 block h-28 rounded-lg border bg-background/60 bg-grid"
+                    aria-label={`Open ${t.name}`}
+                  />
+                  <div className="flex items-start justify-between gap-3">
+                    <Link href={`/work/${t.slug}`} className="text-sm font-medium hover:underline underline-offset-2">
+                      {t.name}
+                    </Link>
+                    <span className="rounded-md border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+                      {t.category}
                     </span>
-                  ))}
+                  </div>
+                  <p className="mt-2 flex-1 text-[13px] leading-relaxed text-muted-foreground">
+                    {t.desc}
+                  </p>
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {t.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md bg-muted px-2 py-0.5 font-mono text-[10px] text-muted-foreground"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="mt-5 flex items-center gap-2 border-t pt-4">
+                    {external && (
+                      <Link
+                        href={external}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                      >
+                        {t.repo ? (
+                          <>
+                            <GithubIcon className="size-3.5" /> Source
+                          </>
+                        ) : (
+                          <>
+                            <ArrowUpRight className="size-3.5" /> Live
+                          </>
+                        )}
+                      </Link>
+                    )}
+                    <Link
+                      href={`/work/${t.slug}`}
+                      className="ml-auto inline-flex items-center gap-1 text-[13px] font-medium transition-opacity hover:opacity-70"
+                    >
+                      View project <ArrowUpRight className="size-3.5" />
+                    </Link>
+                  </div>
                 </div>
-                <div className="mt-5 flex items-center gap-2 border-t pt-4">
-                  <Link
-                    href="https://github.com/mcpfy"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
-                  >
-                    <GithubIcon className="size-3.5" /> Source
-                  </Link>
-                  <Link
-                    href="/docs"
-                    className="ml-auto inline-flex items-center gap-1 text-[13px] font-medium transition-opacity hover:opacity-70"
-                  >
-                    Try now <ArrowUpRight className="size-3.5" />
-                  </Link>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
       </div>

@@ -13,18 +13,18 @@ export function NotFoundContent() {
           404
         </p>
         <h1 className="mt-4 text-balance text-4xl font-semibold tracking-tight sm:text-5xl">
-          This endpoint doesn&apos;t{" "}
+          This page doesn&apos;t{" "}
           <span className="font-serif italic font-normal">exist</span>
         </h1>
         <p className="mt-5 max-w-md text-balance-pretty text-muted-foreground">
-          The page you were looking for has moved, or never shipped.
+          The page you were looking for has moved, or never existed.
         </p>
         <div className="mt-8 flex gap-3">
           <Button asChild size="lg">
             <Link href="/">Back home</Link>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <Link href="/docs">Read the docs</Link>
+            <Link href="/work">See the work</Link>
           </Button>
         </div>
       </div>

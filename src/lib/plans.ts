@@ -1,105 +1,92 @@
 /**
- * Plan catalogue. Shared by the marketing pricing page and the in-app
- * billing screen so the two can never drift apart.
+ * Stack catalogue. Shared by the stack page and the home-page quickstart.
  */
 
-export type Tier = {
+export type StackGroup = {
   name: string;
-  monthly: number | null;
-  credits: string;
-  /** Request allowance, shown under credits on the marketing pricing page. */
-  requests: string;
+  headline: string;
+  caption: string;
+  summary: string;
+  focus: string;
   blurb: string;
   cta: string;
+  href: string;
   featured?: boolean;
-  features: string[];
+  items: string[];
 };
 
-export const YEARLY_DISCOUNT = 0.17;
-
-export const tiers: Tier[] = [
+export const stackGroups: StackGroup[] = [
   {
-    name: "Free",
-    monthly: 0,
-    credits: "$5 included monthly",
-    requests: "30k requests / month",
-    blurb: "Everything you need to ship your first MCP server.",
-    cta: "Start for free",
-    features: [
-      "2 projects",
-      "7 days analytics retention",
-      "1 team member",
-      "Deploy from GitHub organization",
-    ],
+    name: "Languages",
+    headline: "6",
+    caption: "languages",
+    summary: "Python · TypeScript · JavaScript · Java · C++ · SQL",
+    focus: "Daily drivers: TypeScript, Python and SQL",
+    blurb: "From typed frontends to FastAPI services and PyTorch notebooks.",
+    cta: "See the work",
+    href: "/work",
+    items: ["Python", "TypeScript", "JavaScript", "Java", "C++", "SQL"],
   },
   {
-    name: "Hobby",
-    monthly: 25,
-    credits: "$30 included, then pay-as-you-go",
-    requests: "300k requests / month",
-    blurb: "For side projects heading to the marketplaces.",
-    cta: "Get started",
+    name: "AI & LLM",
+    headline: "LLM",
+    caption: "agents & RAG",
+    summary: "LangChain · OpenAI API · Anthropic · MCP",
+    focus: "Prompt design · tool calling · structured output",
+    blurb: "Multi-agent orchestration, retrieval pipelines, vector search and grounded generation — with a deterministic layer underneath.",
+    cta: "See AI projects",
+    href: "/work/paisa",
     featured: true,
-    features: [
-      "5 projects",
-      "30 days analytics retention",
-      "3 team members",
-      "Preview deployments",
-      "Deploy from GitHub organization",
-      "Cold-start prevention",
-      "Email support",
+    items: [
+      "Multi-agent orchestration",
+      "Intent routing & tool calling",
+      "Retrieval pipelines, vector search, embeddings",
+      "Text-to-SQL & grounded generation",
+      "Fail-closed escalation",
+      "LangChain, OpenAI API, Anthropic, MCP",
     ],
   },
   {
-    name: "Startup",
-    monthly: 250,
-    credits: "$300 included, then pay-as-you-go",
-    requests: "3M requests / month",
-    blurb: "For teams running MCP in production.",
-    cta: "Get started",
-    features: [
-      "Unlimited projects",
-      "1 year analytics retention",
-      "10 team members",
-      "Preview deployments",
-      "Deploy from GitHub organization",
-      "Cold-start prevention",
-      "All regions",
-      "Dedicated Slack channel",
+    name: "ML & Data",
+    headline: "ML",
+    caption: "& data",
+    summary: "PyTorch · TensorFlow · scikit-learn · NumPy · Pandas",
+    focus: "PostgreSQL · MongoDB · Redis · DynamoDB · vector DBs",
+    blurb: "Models and benchmarks where accuracy is measured, on data stores that keep the record straight.",
+    cta: "See the playbook",
+    href: "/playbook",
+    items: [
+      "PyTorch, TensorFlow, scikit-learn",
+      "NumPy, Pandas, Streamlit",
+      "PostgreSQL, MongoDB, Redis",
+      "DynamoDB & vector databases",
+      "Benchmarks & evals",
     ],
   },
   {
-    name: "Enterprise",
-    monthly: null,
-    credits: "Unlimited volume pricing",
-    requests: "Unlimited requests",
-    blurb: "Procurement, compliance and scale.",
-    cta: "Contact sales",
-    features: [
-      "Unlimited projects",
-      "Unlimited analytics retention",
-      "Unlimited team members",
-      "Preview deployments",
-      "Deploy from GitHub organization",
-      "Cold-start prevention",
-      "All regions",
-      "Premium support",
+    name: "Product & infra",
+    headline: "0 → 1",
+    caption: "& ship",
+    summary: "React · Next.js · React Native · Expo",
+    focus: "FastAPI · Django · Node.js · Express · GraphQL · WebSockets",
+    blurb: "Frontend, backend and deploy pipeline in one loop — from schema to interface to production.",
+    cta: "Get in touch",
+    href: "/contact",
+    items: [
+      "React, Next.js, React Native, Expo",
+      "FastAPI, Django, Node.js, Express",
+      "REST, GraphQL, WebSockets",
+      "AWS, GCP, Lambda, Docker, Kubernetes",
+      "GitHub Actions, Jenkins, CI/CD",
+      "Git, testing, monitoring, code review",
     ],
   },
 ];
 
-export const metered = [
-  { label: "Tool-call requests", price: "$0.10", unit: "per 1,000" },
-  { label: "Eval runs", price: "$1.00", unit: "per run" },
-  { label: "End-to-end checks", price: "$2.00", unit: "per check" },
+/** The supporting rows under the four stack cards. */
+export const toolkit = [
+  { label: "Languages", value: "Python, TypeScript, JavaScript, Java, C++, SQL" },
+  { label: "Backend", value: "FastAPI, Django, Node.js, Express, REST, GraphQL, WebSockets" },
+  { label: "Infra", value: "AWS, GCP, Lambda, Docker, Kubernetes, GitHub Actions, Jenkins, CI/CD" },
+  { label: "Practice", value: "Git, testing, monitoring, code review, Agile, Jira" },
 ];
-
-/** Monthly price for a tier, discounted when billed yearly. */
-export function priceFor(tier: Tier, yearly: boolean) {
-  if (tier.monthly === null) return "Custom";
-  if (tier.monthly === 0) return "$0";
-  const value = yearly
-    ? Math.round(tier.monthly * (1 - YEARLY_DISCOUNT))
-    : tier.monthly;
-  return `$${value}`;
-}

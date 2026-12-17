@@ -11,10 +11,10 @@ export function Stats() {
         <div className="py-16 text-center md:py-24">
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-              Built in the open.
+              Numbers behind the work.
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base text-muted-foreground md:text-lg">
-              One of the most adopted open-source MCP frameworks. Open from day one.
+              Tests, checks and one rule: no number invented by a model.
             </p>
           </Reveal>
         </div>
@@ -30,14 +30,14 @@ export function Stats() {
                 </p>
                 <p className="mt-4 text-[15px] text-muted-foreground">{s.label}</p>
                 <div className="mt-5 flex gap-5">
-                  {(s.tags ?? [s.cta]).filter(Boolean).map((t) => (
+                  {(s.links ?? []).map((l) => (
                     <Link
-                      key={t}
-                      href="/docs"
+                      key={l.label}
+                      href={l.href}
                       className="group inline-flex items-center gap-1 text-[14px]"
                     >
                       <span className="underline underline-offset-2 decoration-border group-hover:decoration-foreground">
-                        {t}
+                        {l.label}
                       </span>
                       <ArrowUpRight className="size-3.5" />
                     </Link>

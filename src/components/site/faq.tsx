@@ -21,8 +21,8 @@ export function Faq() {
               Frequently asked questions
             </h2>
             <p className="mt-4 max-w-sm text-base text-muted-foreground">
-              Everything you need to build, deploy, test, and publish with{" "}
-              {site.name}.
+              Everything you need to know about the work, the stack, and
+              working with {site.shortName}.
             </p>
           </div>
         </Reveal>

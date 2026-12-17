@@ -17,8 +17,8 @@ export function LegalPage({
         <div className="container-page">
           <div className="mx-auto max-w-3xl space-y-8 text-[15px] leading-relaxed text-muted-foreground [&_h2]:text-lg [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-foreground [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1.5 [&_ul]:pl-5">
             <div className="rounded-xl border bg-card/40 p-5 text-[13px]">
-              This is a demonstration project. The text below is placeholder
-              content and is not legal advice or an enforceable agreement.
+              Plain-language notes about this personal site. Not legal advice
+              or a formal agreement.
             </div>
             {children}
           </div>

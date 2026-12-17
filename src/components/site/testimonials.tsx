@@ -1,3 +1,4 @@
+import { Terminal } from "lucide-react";
 import { MarqueeVertical } from "@/components/ui/marquee-vertical";
 import { FrameSection } from "./frame";
 import { Reveal } from "./reveal";
@@ -9,14 +10,6 @@ function initials(name: string) {
 
 const swatches = ["#6366f1", "#f97316", "#10b981", "#e11d48", "#8b5cf6", "#0ea5e9"];
 
-function XMark() {
-  return (
-    <svg viewBox="0 0 24 24" className="size-3.5 text-muted-foreground/60" aria-hidden fill="currentColor">
-      <path d="M18.9 2H22l-7.1 8.1L23.2 22h-6.5l-5.1-6.7L5.8 22H2.7l7.6-8.7L1.5 2h6.7l4.6 6.1L18.9 2Zm-1.1 18h1.7L7.3 3.7H5.5L17.8 20Z" />
-    </svg>
-  );
-}
-
 function Card({ t, i }: { t: Testimonial; i: number }) {
   return (
     <figure className="border-b px-5 py-6">
@@ -24,7 +17,7 @@ function Card({ t, i }: { t: Testimonial; i: number }) {
         <blockquote className="text-[14px] leading-relaxed text-foreground/90">
           {t.body}
         </blockquote>
-        <XMark />
+        <Terminal className="mt-0.5 size-3.5 shrink-0 text-muted-foreground/60" />
       </div>
       <figcaption className="mt-4 flex items-center gap-2.5 border-t pt-4">
         <span
@@ -53,10 +46,10 @@ export function Testimonials() {
       <div className="py-16 text-center md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-            Developers love it
+            What I optimize for
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground md:text-lg">
-            Thousands of dev teams are building with the open SDK.
+            Fifteen notes from the systems I have shipped.
           </p>
         </Reveal>
 
@@ -69,7 +62,7 @@ export function Testimonials() {
               className={ci === 2 ? "hidden lg:flex" : ci === 1 ? "hidden sm:flex" : ""}
             >
               {col.map((t, i) => (
-                <Card key={t.handle} t={t} i={i * 3 + ci} />
+                <Card key={`${t.name}-${t.handle}-${i}`} t={t} i={i * 3 + ci} />
               ))}
             </MarqueeVertical>
           ))}

@@ -1,7 +1,6 @@
 import { site } from "./site";
 /**
- * All marketing copy lives here so pages stay layout-only.
- * Testimonials are illustrative personas, not real endorsements.
+ * All site copy lives here so pages stay layout-only.
  */
 
 export type MenuItem = {
@@ -13,117 +12,124 @@ export type MenuItem = {
   tile: string;
 };
 
-/** Left group of the Platform mega-menu. */
+/** Left group of the Work mega-menu — eight selected projects. */
 export const platformCloud: MenuItem[] = [
   {
-    title: "MCP Hosting",
-    desc: "Deploy MCP apps and servers to production.",
-    href: "/platform/hosting",
-    icon: "cloud",
-    tile: "from-sky-100 to-blue-200 dark:from-sky-500/25 dark:to-blue-500/10",
+    title: "Yetsy Studio",
+    desc: "A native video editor with film planning, shot generation and an editing agent.",
+    href: "/work/yetsy-studio",
+    icon: "sparkles",
+    tile: "from-emerald-100 to-green-200 dark:from-emerald-500/25 dark:to-green-500/10",
   },
   {
-    title: "Cross-client testing",
-    desc: "Run the same checks across ChatGPT, Claude, and more.",
-    href: "/platform/cross-client-testing",
-    icon: "flask",
-    tile: "from-fuchsia-100 to-pink-200 dark:from-fuchsia-500/25 dark:to-pink-500/10",
-  },
-  {
-    title: "Publishing checks",
-    desc: "Audit your MCP app against Apps Store and Connector requirements.",
-    href: "/platform/publishing-checks",
-    icon: "checks",
-    tile: "from-amber-100 to-orange-200 dark:from-amber-500/25 dark:to-orange-500/10",
-  },
-  {
-    title: "Cloud Inspector",
-    desc: "Trace, replay, and debug MCP traffic in production.",
-    href: "/platform/cloud-inspector",
-    icon: "search",
-    tile: "from-slate-100 to-indigo-200 dark:from-slate-500/25 dark:to-indigo-500/10",
-  },
-  {
-    title: "Public chat",
-    desc: "Embeddable chat surfaces for your product.",
-    href: "/platform/public-chat",
-    icon: "chat",
-    tile: "from-rose-100 to-pink-200 dark:from-rose-500/25 dark:to-pink-500/10",
-  },
-  {
-    title: "Analytics",
-    desc: "Usage, latency, and reliability in one place.",
-    href: "/platform/analytics",
+    title: "Paisa",
+    desc: "AI CFO and AI-native ERP. The model never computes a number.",
+    href: "/work/paisa",
     icon: "chart",
     tile: "from-teal-100 to-emerald-200 dark:from-teal-500/25 dark:to-emerald-500/10",
   },
   {
-    title: "Vibe",
-    desc: "Create MCP apps with natural language.",
-    href: "/vibe",
+    title: "NutriScan AI",
+    desc: "AI health agent with a deterministic clinical safety layer.",
+    href: "/work/nutritiscan-ai",
+    icon: "flask",
+    tile: "from-rose-100 to-pink-200 dark:from-rose-500/25 dark:to-pink-500/10",
+  },
+  {
+    title: "Playdeck",
+    desc: "A browser arcade with 20 original games.",
+    href: "/work/playdeck",
     icon: "sparkles",
     tile: "from-lime-100 to-stone-200 dark:from-lime-500/20 dark:to-stone-500/10",
   },
+  {
+    title: "Tiko",
+    desc: "A cursor buddy that looks, talks and points.",
+    href: "/work/tiko",
+    icon: "search",
+    tile: "from-slate-100 to-indigo-200 dark:from-slate-500/25 dark:to-indigo-500/10",
+  },
+  {
+    title: "Talktin",
+    desc: "An AI voice studio built around a 60-second limit.",
+    href: "/work/talktin",
+    icon: "chat",
+    tile: "from-sky-100 to-blue-200 dark:from-sky-500/25 dark:to-blue-500/10",
+  },
+  {
+    title: "Zylo",
+    desc: "E-commerce for the parts that are actually hard.",
+    href: "/work/zylo",
+    icon: "cloud",
+    tile: "from-amber-100 to-orange-200 dark:from-amber-500/25 dark:to-orange-500/10",
+  },
+  {
+    title: "Folio",
+    desc: "Thirty PDF tools, and the file never leaves the device.",
+    href: "/work/folio",
+    icon: "checks",
+    tile: "from-violet-100 to-purple-200 dark:from-violet-500/25 dark:to-purple-500/10",
+  },
 ];
 
-/** Right group of the Platform mega-menu. */
+/** Right group of the Work mega-menu — open-source libraries. */
 export const platformOpenSource = [
   {
-    title: `${"mcpfy"} SDK`,
-    desc: "Open-source full-stack SDK for MCP. Build MCP Apps, Servers, clients, and agents in TypeScript or Python.",
-    href: "/sdk",
-    tags: ["TS", "PY"],
+    title: "agent-framework",
+    desc: "Agents that cannot invent a fact — the grounding machinery extracted from Paisa.",
+    href: "/work/agent-framework",
+    tags: ["TS"],
   },
   {
-    title: `${"mcpfy"} Inspector`,
-    desc: "Debug and inspect your MCP servers in real-time.",
-    href: "/inspector",
-    tags: [],
+    title: "cited-retrieval",
+    desc: "Retrieval you can cite, and that answers the same way twice.",
+    href: "/work/cited-retrieval",
+    tags: ["TS"],
   },
 ];
 
-/** Solutions mega-menu — a divided grid of two feature cells. */
+/** Focus mega-menu — a divided grid of two feature cells. */
 export const solutionsMenu = [
   {
-    title: "MCP Apps",
-    desc: "Build MCP Apps for ChatGPT and other chat clients.",
-    href: "/docs",
+    title: "AI for money & health",
+    desc: "Paisa and NutriScan AI — the two places a wrong answer costs the most.",
+    href: "/work/paisa",
   },
   {
-    title: "MCP Servers",
-    desc: "Deploy and manage MCP servers at scale.",
-    href: "/docs",
+    title: "Products & tools",
+    desc: "Yetsy Studio, Playdeck, Folio, Harness, Tiko and the rest of the twelve systems.",
+    href: "/work",
   },
 ];
 
 export const navLinks = [
-  { label: "Customers", href: "/customers" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Blog", href: "/blog" },
-  { label: "Docs", href: "/docs" },
+  { label: "Experience", href: "/experience" },
+  { label: "Stack", href: "/stack" },
+  { label: "Writing", href: "/writing" },
+  { label: "Playbook", href: "/playbook" },
 ];
 
 /* ---------------------------------- hero --------------------------------- */
 
 export const trustedLogos = [
-  "Northwind", "Aperture", "Cogent", "Lumen Labs", "Brightpath",
-  "Sundial", "Meridian", "Ironclad", "Blue Harbor", "Kestrel",
+  "TypeScript", "Python", "Next.js", "Anthropic", "OpenAI", "LangChain",
+  "MCP", "PostgreSQL", "Docker", "Swift",
 ];
 
 /* -------------------------------- surfaces -------------------------------- */
 
 export const surfaceGroups = [
   {
-    label: "AI Chats",
-    items: ["ChatGPT", "Claude", "Gemini Enterprise", "Copilot 365", "CopilotKit"],
+    label: "AI for money & health",
+    items: ["Paisa", "NutriScan AI", "agent-framework", "cited-retrieval", "MCPfy Inspector"],
   },
   {
-    label: "Coding agents",
-    items: ["Codex", "Claude Code", "Cursor", "VS Code"],
+    label: "Products",
+    items: ["Playdeck", "Tiko", "Talktin", "Zylo", "Harness", "Folio"],
   },
   {
-    label: "Internal agents",
-    items: ["OpenAI Agents", "Claude Agent SDK", "Mastra", "LangChain", "Vercel AI SDK"],
+    label: "Stack",
+    items: ["TypeScript", "Python", "Next.js", "React Native", "PostgreSQL", "Swift"],
   },
 ];
 
@@ -140,141 +146,163 @@ export type LifecycleStage = {
 export const lifecycle: LifecycleStage[] = [
   {
     id: "build",
-    kicker: "build",
-    title: "Start from an SDK, a skill, or a vibe.",
-    body: "Scaffold with the mcpfy SDK. Install a skill into your coding agent. Or describe your app and watch it scaffold. Already writing MCP servers? Drop your existing code in unchanged.",
+    kicker: "architecture",
+    title: "Agent systems for money and health.",
+    body: "Paisa and NutriScan share one shape: a question enters at the top, a supervisor routes it to the specialist that owns it, and the work drops into a deterministic engine below — where the model gets no vote.",
     cards: [
-      { title: "SDK", desc: "Scaffold in one command.", cta: { label: "Read the docs", href: "/docs" } },
-      { title: "Skill", desc: "Install the skill for your coding agent.", cta: { label: "Get the skill", href: site.github } },
-      { title: "Vibe", desc: "Vibe code your MCP App.", cta: { label: "Try Vibe", href: "/vibe" } },
+      { title: "Supervisor", desc: "Routes each question to the specialist that owns it.", cta: { label: "See Paisa", href: "/work/paisa" } },
+      { title: "Specialists", desc: "Each one sees only the slice of the record it needs.", cta: { label: "See NutriScan", href: "/work/nutritiscan-ai" } },
+      { title: "Engine", desc: "Straight lines below the model: ledger, triage, rules.", cta: { label: "See all work", href: "/work" } },
     ],
   },
   {
     id: "deploy",
-    kicker: "deploy",
-    title: "One push. Live in seconds.",
-    body: "Connect your repo once. Every push auto-deploys to mcpfy Cloud. No YAML. No Dockerfile archaeology.",
+    kicker: "grounding",
+    title: "The model never computes a number.",
+    body: "In Paisa, balances are projections over an append-only journal. The assistant's only job is to call the right tool and explain what came back. A verifier then checks every figure in the answer against the tool outputs from that turn — anything untraceable is rejected and rewritten, or not sent at all.",
     cards: [
-      { title: "GitHub App", desc: "Connect once. Every push auto-deploys to mcpfy Cloud.", cta: { label: "Connect", href: "/cloud?source=github" } },
-      { title: "Preview per branch", desc: "A live, unique URL for every pull request." },
-      { title: "Custom domains", desc: "Ship your app under your own domain. SSL handled." },
+      { title: "Append-only journal", desc: "Every balance is a projection over entries that are never rewritten.", cta: { label: "Read about Paisa", href: "/work/paisa" } },
+      { title: "Tool registry", desc: "Each function sits beside the schema the model reads.", cta: { label: "See agent-framework", href: "/work/agent-framework" } },
+      { title: "Verifier", desc: "A figure no tool returned never makes it into an answer.", cta: { label: "See cited-retrieval", href: "/work/cited-retrieval" } },
     ],
   },
   {
     id: "publish",
-    kicker: "publish",
-    title: "Derisk your path to the marketplaces.",
-    body: "Get your app in front of users in ChatGPT and Claude. Submission assets generated for you. Share an embedded chat anywhere you already have an audience.",
+    kicker: "safety",
+    title: "Fail closed, not open.",
+    body: "NutriScan puts deterministic triage before the model reasons. A model may raise suspicion; nothing it says can lower a rule-derived verdict. On error the clinical safety layer fails closed, and the turn can end outright.",
     cards: [
-      { title: "Marketplace checklists", desc: "Know when you're ready to submit." },
-      { title: "Submission assets", desc: "Logo, copy, and screenshots generated for you." },
-      { title: "Embedded chat", desc: "Automatic shareable chat for your MCP server." },
+      { title: "Deterministic triage", desc: "Rules run first, before a single token of reasoning.", cta: { label: "Explore NutriScan", href: "/work/nutritiscan-ai" } },
+      { title: "Structured clinical state", desc: "Symptoms, history and diet kept as data — not as chat.", cta: { label: "Read the project", href: "/work/nutritiscan-ai" } },
+      { title: "Fail-closed escalation", desc: "When in doubt, escalate to a human instead of guessing.", cta: { label: "See the playbook", href: "/playbook" } },
     ],
   },
   {
     id: "iterate",
-    kicker: "iterate",
-    title: "Preview it before a user sees it.",
-    body: "Cloud Inspector runs your MCP server against real clients. Fire tool calls, inspect JSON-RPC, swap models — no local setup.",
+    kicker: "inspection",
+    title: "See exactly what the model saw.",
+    body: "Most MCP bugs are not in the model — they are a schema that does not match the handler, or a tool that silently returns nothing. I built the Inspector during the MCPfy.ai internship to make that visible instead of leaving it to be inferred from an agent behaving oddly.",
     cards: [
-      { title: "Cloud Inspector", desc: "Debug from any browser.", cta: { label: "Open Inspector", href: "/inspector" } },
-      { title: "Model swap", desc: "Test the same call against GPT, Claude, Gemini." },
-      { title: "Automatic evals", desc: "Across every model and client.", cta: { label: "Try Evals", href: "/platform/cross-client-testing" } },
+      { title: "MCPfy Inspector", desc: "Connect, see the tools a server exposes, call them, read what comes back.", cta: { label: "Open the Inspector", href: "/work/mcpfy-inspector" } },
+      { title: "Measured, not assumed", desc: "Tiko's pointing benchmark: 93 checks, 27 of 27 label hits.", cta: { label: "See Tiko", href: "/work/tiko" } },
+      { title: "Regression coverage", desc: "Every fix lands with a test that would have caught it.", cta: { label: "Browse the stack", href: "/stack" } },
     ],
   },
   {
     id: "monitor",
-    kicker: "monitor",
-    title: "Don't go blind in production.",
-    body: "See how people actually use your MCP app. Analytics, session replay, and observability built in — so you catch regressions before users report them.",
+    kicker: "shipping",
+    title: "From a sentence to a live product.",
+    body: "The rest of the work is shipping: a browser arcade with 20 original games, thirty PDF tools that never upload your file, a context workspace for Claude and ChatGPT, a voice studio built around a 60-second limit, and a cursor buddy that points at the button you need.",
     cards: [
-      { title: "Analytics", desc: "Traffic, tool-call volume, and latency at a glance." },
-      { title: "Session tracking", desc: "Replay a user's conversation end-to-end." },
-      { title: "Observability", desc: "Traces, error rates, and alerts on regressions." },
+      { title: "Playdeck", desc: "Twenty original games, email accounts and a one-time membership.", cta: { label: "Play the arcade", href: "/work/playdeck" } },
+      { title: "Folio", desc: "Thirty PDF tools running in the browser on pdf.js and pdf-lib.", cta: { label: "Open Folio", href: "/work/folio" } },
+      { title: "Harness", desc: "A brief builder and local context app for Claude and ChatGPT.", cta: { label: "See Harness", href: "/work/harness" } },
     ],
   },
 ];
 
-/* ------------------------------ testimonials ------------------------------ */
+/* --------------------------------- notes ---------------------------------- */
 
 export type Testimonial = { body: string; name: string; handle: string };
 
 export const testimonials: Testimonial[] = [
-  { body: "Been meaning to try mcpfy — started a ChatGPT app today and wasn't sure it was the right use case. Turns out it very much is.", name: "Priya Raman", handle: "@priyabuilds" },
-  { body: "Solid addition to the MCP client ecosystem. The Inspector alone saved me an afternoon.", name: "Tomas Lindqvist", handle: "@tlindqvist" },
-  { body: "Infra isn't just plumbing, it's distribution. Whoever owns the rails agents use to talk to the outside world ends up with real leverage.", name: "Dana Whitfield", handle: "@danawhit" },
-  { body: "Easily the smoothest Python path for building an agent-facing MCP server. I can iterate from the CLI and test against a real agent in seconds — most tooling assumes you're only ever in a chat client.", name: "Marcus Oyelaran", handle: "@moyelaran" },
-  { body: "The open way to connect any model to any MCP server and build agents with real tool access, without getting locked into one vendor's client.", name: "Elena Sokolova", handle: "@esokolova" },
-  { body: "Shipped our internal MCP server to production before standup finished. git push, done. 🚀", name: "Reuben Adeyemi", handle: "@reubendev" },
-  { body: "Widget support landing on the open spec matters — the whole community benefits when compatibility is the default instead of an afterthought.", name: "Ines Ferreira", handle: "@inesferreira" },
-  { body: "mcpfy is really onto something here.", name: "Darren Cole", handle: "@dcole" },
-  { body: "Open-source dev tools and infrastructure for MCP, helping teams build and deploy custom agents fast. Exactly the layer that was missing.", name: "Hana Kobayashi", handle: "@hanakb" },
-  { body: "Great to see mcpfy shipping in the open. We're running a hack night with them next week to put it through its paces 😉", name: "Philipp Braun", handle: "@pbraun" },
-  { body: "MCP evals are finally a first-class thing and not a pile of bash scripts I maintain alone 👀", name: "Jeffrey Nwosu", handle: "@jeffnwosu" },
-  { body: "Launched! Open infrastructure for MCP agents — spin up and aggregate servers behind a single endpoint with zero friction.", name: "Clara Bennett", handle: "@clarabee" },
-  { body: "Sharp execution. They've stripped deployment and aggregation down to one endpoint. Data teams and internal dashboards could slot this in and cut weeks off agent builds.", name: "Victor Tran", handle: "@vtran" },
-  { body: "Just found this: an open library that connects any LLM to MCP tools for custom agents, with browsing, search and file access working out of the box.", name: "Aisha Mahmood", handle: "@aishamah" },
-  { body: "Code mode in the client is a great call. Define which servers the agent can use, flip it on, and the agent discovers tools and executes against them as plain modules.", name: "Pietro Zullo", handle: "@pzullo" },
+  { body: "The model never computes a number. Balances are projections over an append-only journal, and the assistant only calls tools and explains what came back.", name: "Paisa", handle: "AI CFO · 237 tests" },
+  { body: "Every figure in an answer is checked against the tool outputs from that turn. Anything untraceable is rewritten — or not sent at all.", name: "Paisa", handle: "the verifier" },
+  { body: "A model may raise suspicion; nothing it says can lower a rule-derived verdict.", name: "NutriScan AI", handle: "clinical safety layer" },
+  { body: "Deterministic triage runs before the model reasons, and the layer fails closed on error.", name: "NutriScan AI", handle: "triage" },
+  { body: "Each specialist sees only the slice of the record it needs — a supervisor, and Doctor, Nutrition, Fitness, Lab and Coach agents.", name: "NutriScan AI", handle: "supervisor + five specialists" },
+  { body: "Writing the grounding library standalone paid for itself immediately: the first test found ₹26 counted as grounded by a balance of ₹32,42,600.", name: "agent-framework", handle: "grounding · 22 tests" },
+  { body: "Every passage carries its source and the date it was last verified, because a correct answer drawn from a stale document is still wrong.", name: "cited-retrieval", handle: "BM25 · 12 tests" },
+  { body: "The same question returns the same passages — inspectable when a result looks wrong, and pinnable in CI.", name: "cited-retrieval", handle: "deliberately not embeddings" },
+  { body: "A 60-second function limit changed the design: each block is its own request, and the audio is joined in the browser.", name: "Talktin", handle: "AI voice studio · 30 tests" },
+  { body: "A failure on block fifteen keeps the fourteen that worked, and generating again retries only what is missing.", name: "Talktin", handle: "long-form narration" },
+  { body: "Six screens drawn at Retina resolution, twenty-nine Hinglish questions phrased the way people say them, each asked twice.", name: "Tiko", handle: "pointing benchmark · 93 checks" },
+  { body: "When the model names a label, the Mac reads the screen itself and snaps to that text — 27 of 27 on target.", name: "Tiko", handle: "measured, not assumed" },
+  { body: "Redaction rewrites the matched pages as images, so the hidden words are not still selectable in the copy that ships.", name: "Folio", handle: "30 PDF tools · on-device" },
+  { body: "The catalog module is server-only — it failed the build the moment a client component reached for the database, which is exactly when you want to find out.", name: "Zylo", handle: "194 products in Postgres" },
+  { body: "Reviews are their own table rather than JSON on the product, because a review written by a customer has to point at the customer.", name: "Zylo", handle: "e-commerce" },
 ];
 
 /* ---------------------------------- stats --------------------------------- */
 
-export const stats = [
-  { value: "9M+", label: "SDK downloads across Python and TypeScript.", tags: ["Python", "TypeScript"] },
-  { value: "10k+", label: "GitHub stars. Open-source since day one.", cta: "Contribute" },
-  { value: "<60s", label: "From git push to live MCP App or Server.", cta: "Deploy" },
+export const stats: {
+  value: string;
+  label: string;
+  links?: { label: string; href: string }[];
+}[] = [
+  {
+    value: "237",
+    label: "tests behind Paisa — a double-entry ledger where the model never computes a number.",
+    links: [
+      { label: "Paisa", href: "/work/paisa" },
+      { label: "Vitest", href: "/stack" },
+    ],
+  },
+  {
+    value: "93",
+    label: "checks behind Tiko's pointing benchmark — with 27 of 27 label hits on target.",
+    links: [
+      { label: "Tiko", href: "/work/tiko" },
+      { label: "Swift", href: "/stack" },
+    ],
+  },
+  {
+    value: "12",
+    label: "systems shipped, one rule: nothing is assumed that can be measured.",
+    links: [{ label: "View work", href: "/work" }],
+  },
 ];
 
 /* ----------------------------------- faq ---------------------------------- */
 
 export const faq = [
   {
-    q: "What is mcpfy?",
-    a: "mcpfy is a platform for deploying, testing, observing, and publishing MCP servers and MCP apps. It's built around an open-source SDK for TypeScript and Python and an open-source MCP Inspector. Deploys run from GitHub, the CLI, or mcpfy's own MCP server, and the platform covers the lifecycle after deploy: cross-client testing, MCP-native analytics, and publishing checks for the ChatGPT Apps Store and Claude Connectors.",
+    q: "Who is Adarsh Bhardwaj?",
+    a: "A fullstack and AI engineer, marketer and video creator. I build agent systems for the two places a wrong answer costs you money and health — Paisa and NutriScan AI — along with the open tools underneath them, and I ship products from a native video editor to browser games and PDF workbenches.",
   },
   {
-    q: "How fast can I deploy an MCP server on mcpfy?",
-    a: "Under 60 seconds from git push to a live MCP endpoint. Connect the GitHub App once and every push deploys automatically, or run npx mcpfy deploy from the CLI. An agent can also drive deployments through mcpfy's official MCP server.",
+    q: "What are you working on now?",
+    a: "Paisa, an AI CFO and AI-native ERP; NutriScan AI, a health agent with a deterministic clinical safety layer; and Yetsy Studio, a native video editor with film planning, shot generation and an editing agent that runs on your own model. Alongside those I build Harness and open-source grounding and retrieval libraries. I am also open to AI engineering roles and contract work.",
   },
   {
-    q: "Which languages and frameworks does mcpfy support?",
-    a: "TypeScript and Python are first-class through the mcpfy SDKs, with presets for other popular MCP frameworks, plus a Dockerfile option for anything else. You can also connect an MCP server hosted elsewhere by URL and use testing, analytics, and publish checks without moving your hosting.",
+    q: "What kind of roles are you open to?",
+    a: "AI engineering, fullstack and agent-system roles, plus contract builds. Growth and engineering for AI products is a good fit too. Email is the fastest way to reach me: adarshbhardwaj9182@gmail.com.",
   },
   {
-    q: "How do I test an MCP server across different AI clients?",
-    a: "mcpfy test suites exercise your deployed server's tools across clients and swap models between GPT, Claude, and Gemini, with model-judged pass/fail results per client and model. Suites can gate CI, so a regression in any client blocks the merge. The embedded Cloud Inspector also lets you invoke tools, browse resources, and preview widgets against real clients with no local setup.",
+    q: "What is Paisa?",
+    a: "A double-entry accounting engine with an AI CFO on top. Balances are projections over an append-only journal, and the model never computes a number. A verifier checks every figure against tool outputs from that turn. On top sit ASC 606 revenue recognition, executable close checks, multi-entity consolidation, Indian GST filing deadlines and a Stripe connector that refuses non-INR charges. 237 tests.",
   },
   {
-    q: "What is the MCP Inspector?",
-    a: "The Inspector is an open-source tool for debugging MCP servers: tool testing, resource browsing, prompt testing, real-time JSON-RPC logging, and widget preview. Run it hosted, locally via the CLI, or self-hosted with Docker. Inside the mcpfy dashboard, the Cloud Inspector runs against your deployed server directly.",
+    q: "What is NutriScan AI?",
+    a: "An AI health agent that reasons over symptoms, history and diet. Specialist agents sit behind a supervisor — Doctor, Nutrition, Fitness, Lab and Coach — and each sees only the slice of the record it needs. Deterministic triage runs before the model and fails closed on error. A separate research workspace brings PubMed and ClinicalTrials.gov records into one investigation with source inspection and exports.",
   },
   {
-    q: "What analytics do I get for my MCP server?",
-    a: "Tool calls, sessions, error rates with issue triage, and p50/p95/p99 latency per tool, resource, and prompt. Traffic breaks down by client, client version, protocol version, and country. Session replay shows the full timeline of each session, and an internal-traffic toggle excludes dashboard and inspector calls from production numbers.",
+    q: "What does “the model never computes a number” mean?",
+    a: "The assistant's only job is to call the right tool and explain what came back. A verifier then checks every figure in the answer against the tool outputs from that turn; anything untraceable is rejected and rewritten, or not sent at all. The rule came out of Paisa and was generalised into agent-framework.",
   },
   {
-    q: "How does authentication work for MCP servers on mcpfy?",
-    a: "OAuth ships with documented providers including Auth0, Better Auth, Clerk, Keycloak, Supabase, and WorkOS, plus support for any custom provider that supports dynamic client registration. Your tools receive verified user context on every call. Clients connect with OAuth 2.1 with PKCE or bearer tokens.",
+    q: "What is cited-retrieval?",
+    a: "Retrieval for corpora where being wrong is expensive and being unreproducible is unacceptable — tax provisions, filings, contract terms. Every passage carries its source and the date it was last verified. Field-weighted scoring with BM25 breaking ties, deliberately not embeddings. 12 tests, zero dependencies.",
   },
   {
-    q: "How do I publish an MCP app to the ChatGPT Apps Store or Claude Connectors?",
-    a: "mcpfy runs six categories of publishing checks mapped to store requirements: protocol and discovery, tool conformance, security and policy, metadata and configuration, domain/TLS/CSP, and assets. Each failed check comes with fix guidance and an autofix flow. End-to-end checks then run your server live inside ChatGPT and Claude to verify tool calls and widget rendering, and a generated submission pack produces listing copy, tool justifications, and reviewer test cases.",
+    q: "Do you do design and front end too?",
+    a: "Yes. I designed the MCPfy.ai marketing site and built the front end that ships it. I also build the interfaces for my own products: NutriScan, Paisa, Playdeck, Zylo, Folio and Harness all carry their own design.",
   },
   {
-    q: "Do pull requests get preview deployments?",
-    a: "Yes. Every branch gets its own MCP URL, so reviewers can point a real client at the change before merge. Available on Hobby and above.",
+    q: "Do you make video content?",
+    a: "Yes — product messaging, captions, social-post drafts and promotional videos. I produce product demos in Hindi and Indian English, coordinating scripts, branding, screen recordings and voiceovers across narrated and silent formats.",
   },
   {
-    q: "Is the mcpfy SDK open source?",
-    a: "Yes. The SDKs for TypeScript and Python — servers, clients, and agents — and the MCP Inspector are open source under the MIT license. The mcpfy cloud platform builds on them.",
+    q: "What is your stack?",
+    a: "Python, TypeScript and SQL day to day, with FastAPI, Next.js, React Native, Anthropic and OpenAI APIs, LangChain and MCP. For data and infrastructure: PostgreSQL, Redis, Docker, Kubernetes and AWS. I write tests with Vitest and keep benchmarks where the answer has to be measured.",
   },
   {
-    q: "How much does mcpfy cost?",
-    a: "The Free plan is $0 and includes $5/month in usage credits. Hobby is $25/month and adds preview deployments, end-to-end checks, and the submission pack. Startup is $250/month with all regions, and Enterprise is custom. Usage is metered ($0.10 per 1k tool-call requests, $1 per eval run, $2 per end-to-end check); discovery traffic like tools/list is never billed.",
+    q: "Are your projects open source?",
+    a: "Many are: agent-framework, cited-retrieval, Paisa, NutriScan's agent and app repositories, Tiko, Talktin, Zylo and Harness all live on GitHub. Each project page links to its repository and live deployment where one exists.",
   },
   {
-    q: "Can I use mcpfy without hosting my server there?",
-    a: "Yes. Connect an existing remote MCP server by URL and get the chat interface, test suites, publish checks, and the submission pack against it. Hosting on mcpfy adds deploys from GitHub, preview environments, and gateway-level analytics.",
+    q: "How do I get in touch?",
+    a: "Email adarshbhardwaj9182@gmail.com — it is the fastest way to reach me. I am happy to talk about agents or retrieval even when it is not a pitch. You can also find me on GitHub, LinkedIn and X.",
   },
 ];
 
@@ -284,224 +312,217 @@ export const footerColumns = [
   {
     title: "Pages",
     links: [
-      { label: "Docs", href: "/docs" },
-      { label: "Developers", href: "/developers" },
-      { label: "Templates", href: "/templates" },
-      { label: "Pricing", href: "/pricing" },
-      { label: "Blog", href: "/blog" },
-      { label: "Careers", href: "/blog" },
+      { label: "Work", href: "/work" },
+      { label: "Experience", href: "/experience" },
+      { label: "Stack", href: "/stack" },
+      { label: "Writing", href: "/writing" },
+      { label: "Playbook", href: "/playbook" },
+      { label: "Contact", href: "/contact" },
     ],
   },
   {
-    title: "Platform",
+    title: "Projects",
     links: [
-      { label: "MCP Hosting", href: "/platform/hosting" },
-      { label: "Cross-client testing", href: "/platform/cross-client-testing" },
-      { label: "Publishing checks", href: "/platform/publishing-checks" },
-      { label: "Submission pack", href: "/platform/submission-pack" },
-      { label: "Cloud Inspector", href: "/platform/cloud-inspector" },
-      { label: "Public chat", href: "/platform/public-chat" },
-      { label: "Analytics", href: "/platform/analytics" },
+      { label: "Yetsy Studio", href: "/work/yetsy-studio" },
+      { label: "Paisa", href: "/work/paisa" },
+      { label: "NutriScan AI", href: "/work/nutritiscan-ai" },
+      { label: "Playdeck", href: "/work/playdeck" },
+      { label: "Tiko", href: "/work/tiko" },
+      { label: "All work", href: "/work" },
     ],
   },
   {
-    title: "Products",
+    title: "Open source",
     links: [
-      { label: "mcpfy SDK", href: "/sdk" },
-      { label: "Vibecode MCP Apps", href: "/vibe" },
-      { label: "Inspector", href: "/inspector" },
+      { label: "agent-framework", href: "/work/agent-framework" },
+      { label: "cited-retrieval", href: "/work/cited-retrieval" },
+      { label: "Paisa", href: "/work/paisa" },
+      { label: "Tiko", href: "/work/tiko" },
+      { label: "Zylo", href: "/work/zylo" },
+      { label: "Harness", href: "/work/harness" },
     ],
   },
   {
-    title: "Socials",
+    title: "Connect",
     links: [
-      { label: "GitHub", href: "https://github.com/mcpfy" },
-      { label: "LinkedIn", href: "#" },
-      { label: "Discord", href: "#" },
-      { label: "Product Hunt", href: "#" },
+      { label: "GitHub", href: site.github },
+      { label: "LinkedIn", href: site.linkedin },
+      { label: "X", href: site.x },
+      { label: "Email", href: `mailto:${site.email}` },
     ],
   },
   {
-    title: "Legal",
+    title: "Site",
     links: [
-      { label: "Privacy Policy", href: "/legal/privacy" },
-      { label: "Terms of Service", href: "/legal/terms" },
-      { label: "Trust Center", href: "/legal/trust" },
+      { label: "Privacy", href: "/legal/privacy" },
+      { label: "Terms", href: "/legal/terms" },
+      { label: "Colophon", href: "/legal/trust" },
     ],
   },
 ];
 
-/* -------------------------------- templates ------------------------------- */
+/* --------------------------------- projects -------------------------------- */
 
 export type Template = {
   name: string;
+  slug: string;
   desc: string;
   tags: string[];
   category: string;
+  repo?: string;
+  live?: string;
 };
 
 export const templateCategories = [
   "All",
-  "Starters",
-  "Authentication",
-  "Examples",
-  "Frameworks",
+  "Founding",
+  "Products",
+  "Open source",
 ];
 
 export const templates: Template[] = [
-  { name: "Starter", desc: "A minimal server with tools, prompts, resources and automatic widget registration.", tags: ["TypeScript"], category: "Starters" },
-  { name: "Python Starter", desc: "The same minimal scaffold, built on the Python SDK with typed tool schemas.", tags: ["Python"], category: "Starters" },
-  { name: "Widgets Starter", desc: "Bind React views directly to tools and render interactive widgets in chat.", tags: ["TypeScript", "React"], category: "Starters" },
-
-  { name: "Supabase OAuth", desc: "MCP server with OAuth authentication backed by Supabase Auth.", tags: ["Auth", "Supabase"], category: "Authentication" },
-  { name: "Clerk OAuth", desc: "Drop-in Clerk authentication with verified user context on every tool call.", tags: ["Auth", "Clerk"], category: "Authentication" },
-  { name: "WorkOS SSO", desc: "Enterprise SSO and directory sync for MCP servers behind a corporate IdP.", tags: ["Auth", "WorkOS"], category: "Authentication" },
-  { name: "Auth0", desc: "OAuth 2.1 with PKCE using Auth0 as the identity provider.", tags: ["Auth", "Auth0"], category: "Authentication" },
-  { name: "Better Auth", desc: "Self-hosted auth with dynamic client registration support.", tags: ["Auth"], category: "Authentication" },
-
-  { name: "Chart Builder", desc: "Turn a table of numbers into an interactive chart widget rendered inline.", tags: ["Widgets"], category: "Examples" },
-  { name: "Diagram Builder", desc: "Describe a flow in plain language and render it as an editable diagram.", tags: ["Widgets"], category: "Examples" },
-  { name: "Postgres Explorer", desc: "Safe, read-only SQL access with schema introspection and row limits.", tags: ["Database"], category: "Examples" },
-  { name: "GitHub Assistant", desc: "Issues, pull requests and code search exposed as typed tools.", tags: ["API"], category: "Examples" },
-  { name: "Web Search", desc: "Search and fetch with content extraction and citation-ready output.", tags: ["API"], category: "Examples" },
-  { name: "Stripe Billing", desc: "Query subscriptions, invoices and customers with scoped credentials.", tags: ["API"], category: "Examples" },
-  { name: "Notion Workspace", desc: "Read and write pages and databases from any MCP client.", tags: ["API"], category: "Examples" },
-  { name: "Linear Issues", desc: "Triage, create and update issues directly from your coding agent.", tags: ["API"], category: "Examples" },
-  { name: "Filesystem", desc: "Sandboxed file read/write with configurable allowlists.", tags: ["Local"], category: "Examples" },
-  { name: "Slack Digest", desc: "Summarise channels and post back on a schedule.", tags: ["API"], category: "Examples" },
-  { name: "Vector Search", desc: "Embed, index and query documents with a pluggable vector store.", tags: ["RAG"], category: "Examples" },
-  { name: "Calendar", desc: "Availability lookup and event creation across providers.", tags: ["API"], category: "Examples" },
-
-  { name: "MCP TypeScript SDK", desc: "Reference server built on the official @modelcontextprotocol/sdk.", tags: ["TypeScript"], category: "Frameworks" },
-  { name: "FastMCP", desc: "A FastMCP server deployed unchanged, with analytics and checks layered on.", tags: ["Python"], category: "Frameworks" },
-  { name: "Express", desc: "Mount an MCP endpoint inside an existing Express application.", tags: ["Node"], category: "Frameworks" },
-  { name: "FastAPI", desc: "Serve MCP alongside your existing FastAPI routes.", tags: ["Python"], category: "Frameworks" },
-  { name: "Hono", desc: "Lightweight edge-ready MCP server on Hono.", tags: ["Edge"], category: "Frameworks" },
-  { name: "Docker", desc: "Bring any language or runtime with a plain Dockerfile.", tags: ["Docker"], category: "Frameworks" },
+  { name: "Yetsy Studio", slug: "yetsy-studio", desc: "A native video editor: film planning, shot generation, timeline editing and an agent beside the cut.", tags: ["Swift", "SwiftUI", "MCP"], category: "Products", live: "https://yetsyai.vercel.app/download", repo: "https://github.com/Adarsh-9182/yetsyai" },
+  { name: "NutriScan AI", slug: "nutritiscan-ai", desc: "AI health agent with a supervisor, specialist agents and a deterministic clinical safety layer.", tags: ["TypeScript", "Next.js", "Anthropic"], category: "Founding", live: "https://www.nutritiscan.com", repo: "https://github.com/Adarsh-9182/nutritiscan-ai" },
+  { name: "Paisa", slug: "paisa", desc: "AI CFO and AI-native ERP: a double-entry ledger where the model never computes a number.", tags: ["TypeScript", "Anthropic", "Postgres"], category: "Founding", live: "https://www.askpaisaai.com", repo: "https://github.com/Adarsh-9182/paisa-core" },
+  { name: "Playdeck", slug: "playdeck", desc: "A browser arcade with 20 original games, saved favorites and personal bests.", tags: ["Next.js", "Canvas", "Postgres"], category: "Products", live: "https://playdeck-arcade.vercel.app" },
+  { name: "Tiko", slug: "tiko", desc: "A cursor buddy that looks, talks and points — measured by a 93-check benchmark.", tags: ["Swift", "SwiftUI", "Gemini"], category: "Products", repo: "https://github.com/Adarsh-9182/tiko" },
+  { name: "Talktin", slug: "talktin", desc: "An AI voice studio built around a 60-second function limit and per-block generation.", tags: ["Next.js", "Gemini", "TypeScript"], category: "Products", repo: "https://github.com/Adarsh-9182/talktin" },
+  { name: "Zylo", slug: "zylo", desc: "E-commerce over 194 products in Postgres, built for the parts that are actually hard.", tags: ["Next.js", "Drizzle", "Postgres"], category: "Products", live: "https://zylo-delta.vercel.app", repo: "https://github.com/Adarsh-9182/ZYLO" },
+  { name: "Harness", slug: "harness", desc: "A context workspace for Claude and ChatGPT: briefs, 500 professions, local context.", tags: ["Next.js", "PGlite", "TypeScript"], category: "Products", live: "https://context-harness-web.vercel.app/", repo: "https://github.com/Adarsh-9182/context-harness" },
+  { name: "Folio", slug: "folio", desc: "Thirty PDF tools running in the browser on pdf.js and pdf-lib — nothing uploaded.", tags: ["Next.js", "pdf.js", "pdf-lib"], category: "Products", live: "https://folio-sooty-pi.vercel.app/#tools" },
+  { name: "agent-framework", slug: "agent-framework", desc: "Agents that cannot invent a fact — the grounding machinery from Paisa, generalised.", tags: ["TypeScript", "Anthropic", "Vitest"], category: "Open source", repo: "https://github.com/Adarsh-9182/agent-framework" },
+  { name: "cited-retrieval", slug: "cited-retrieval", desc: "Retrieval you can cite, and that answers the same way twice. BM25, zero dependencies.", tags: ["TypeScript", "BM25", "Vitest"], category: "Open source", repo: "https://github.com/Adarsh-9182/rag-financial-assistant" },
+  { name: "MCPfy Inspector", slug: "mcpfy-inspector", desc: "MCP server debugging shipped during the MCPfy.ai internship: tools, calls and results.", tags: ["TypeScript", "Next.js", "MCP"], category: "Open source", live: "https://mcpfy-inspector.vercel.app" },
 ];
 
-/** "Build by hand. Or with mcpfy." — the two columns of the comparison table. */
+/** "The demo. Or the system." — two columns of the comparison table. */
 export const comparisonRows = [
   {
-    job: "Hosting",
-    byHand: "Pick a host, write a Dockerfile, wire up TLS and a domain.",
-    withUs: "Connect the repository. Every push ships.",
+    job: "Numbers",
+    byHand: "The model does the arithmetic and hopes the digits survive.",
+    withUs: "The model never computes a number — balances are projections over an append-only journal.",
   },
   {
-    job: "Preview environments",
-    byHand: "Stand up a second stack, or test in production and hope.",
-    withUs: "A live MCP URL for every branch, automatically.",
+    job: "Grounding",
+    byHand: "A figure that sounds plausible passes as fact.",
+    withUs: "Every figure is verified against that turn's tool output; untraceable answers are rewritten or withheld.",
   },
   {
-    job: "Secrets",
-    byHand: "A .env file, a secret manager, and a way to keep them in sync.",
-    withUs: "Per-environment variables injected at runtime.",
+    job: "Retrieval",
+    byHand: "Embeddings return a different answer each run.",
+    withUs: "Every passage carries its source and verification date; the same question returns the same passages.",
   },
   {
-    job: "Debugging",
-    byHand: "console.log, then redeploy, then read the logs again.",
-    withUs: "Every JSON-RPC frame captured, with session replay.",
+    job: "Health triage",
+    byHand: "A fluent model lowers a red-flag verdict.",
+    withUs: "Deterministic triage runs first and fails closed. The model may raise suspicion, never lower a verdict.",
   },
   {
-    job: "Testing across clients",
-    byHand: "Open ChatGPT, then Claude, then Cursor, and click through each one.",
-    withUs: "One suite, run across clients and models, judged automatically.",
+    job: "Voice",
+    byHand: "One long request dies at the function timeout with nothing to show.",
+    withUs: "Each block is its own request; a failure on block fifteen keeps the fourteen that worked.",
   },
   {
-    job: "Analytics",
-    byHand: "Bolt on a generic APM that has never heard of a tool call.",
-    withUs: "MCP-native volume, latency, errors and per-tool health.",
+    job: "PDFs",
+    byHand: "Every file is uploaded to a server to be edited.",
+    withUs: "Tools run in the browser on pdf.js and pdf-lib — the file never leaves the device.",
   },
   {
-    job: "Getting listed",
-    byHand: "Read the directory guidelines and assemble the pack by hand.",
-    withUs: "Publish checks, then a generated submission pack.",
+    job: "Pointing",
+    byHand: "The model guesses coordinates and hopes they land.",
+    withUs: "The Mac reads the screen itself and snaps to the named label — 27 of 27 on target.",
+  },
+  {
+    job: "Video",
+    byHand: "Upload the footage, rent an editor by the month, wait in a render queue.",
+    withUs: "A native timeline, local H.264 export and your own model — no subscription required.",
   },
 ];
 
-/** Why the open SDK beats the alternatives, grouped by what you are doing. */
+/** How I work, grouped by what the work is doing. */
 export const alternatives = [
   {
-    name: "Building servers and apps",
+    name: "Building agents",
     points: [
-      "One package covers servers, clients and agents — not three.",
-      "TypeScript and Python are both first class, not one ported to the other.",
-      "Views bind straight to tools, so widgets ship with the schema that feeds them.",
-      "MIT licensed and self-hostable, so the cloud stays optional.",
+      "A deterministic engine under the model, so the hard part is not probabilistic.",
+      "Grounded generation: no figure leaves an answer without a tool output behind it.",
+      "Fail-closed safety — rules first, escalation instead of guessing.",
+      "Measured rather than assumed, with benchmarks and regression tests for every claim.",
     ],
   },
   {
-    name: "Getting to production",
+    name: "Shipping products",
     points: [
-      "Deploys are GitHub-native, with branch previews and one-click rollback.",
-      "Testing runs across real clients and models, not just a local mock.",
-      "Analytics understand tool calls and sessions, not just HTTP status codes.",
-      "Publishing to the directories is part of the same pipeline.",
+      "Full stack from schema to interface: TypeScript, Next.js, Postgres, Python and FastAPI.",
+      "Design and front end in the same loop as the backend and the deploy pipeline.",
+      "Product demos and social content in Hindi and Indian English, from script to voiceover.",
+      "Verification records: 237 tests behind Paisa, 2,173 behind Yetsy Studio, 93 checks behind Tiko.",
     ],
   },
 ];
 
-/** Scaffold-and-deploy commands shown in the Quick start section. */
+/** What I'm doing now, and what I'm open to. Shown in the Quickstart layout. */
 export const quickstart = [
   {
-    lang: "TypeScript",
+    lang: "Now",
     steps: [
-      { label: "Scaffold", cmd: "npx create-mcpfy-app@latest my-server" },
-      { label: "Run it locally", cmd: "cd my-server && npm run dev" },
-      { label: "Deploy", cmd: "npx mcpfy deploy" },
+      { label: "Founding · Paisa", cmd: "Paisa — AI CFO and AI-native ERP" },
+      { label: "Founding · NutriScan AI", cmd: "NutriScan AI — health agent with a clinical safety layer" },
+      { label: "Founding · Yetsy Studio", cmd: "Yetsy Studio — native video editor with an editing agent" },
+      { label: "Building · Harness", cmd: "Harness — context workspace for Claude and ChatGPT" },
     ],
   },
   {
-    lang: "Python",
+    lang: "Open to",
     steps: [
-      { label: "Scaffold", cmd: "uvx create-mcpfy-app my-server" },
-      { label: "Run it locally", cmd: "cd my-server && uv run dev" },
-      { label: "Deploy", cmd: "uvx mcpfy deploy" },
+      { label: "Roles", cmd: "AI engineering · fullstack · agent systems" },
+      { label: "Contract", cmd: "0 → 1 builds · integrations · product demos" },
+      { label: "Contact", cmd: site.email },
     ],
   },
 ];
 
-/** The MCP servers mcpfy runs itself. */
+/** Elsewhere cards on the home page. */
 export const officialServers = [
   {
-    name: "mcpfy Cloud",
-    url: "https://mcp.mcpfy.ai/mcp",
-    desc: "Manage your servers from any MCP client: create them, deploy them, read logs and check analytics without opening the dashboard.",
+    name: "GitHub",
+    url: "github.com/Adarsh-9182",
+    desc: "Twelve systems and the libraries behind them — Yetsy Studio, Paisa, NutriScan AI, Tiko, Playdeck, agent-framework and more.",
   },
   {
-    name: "mcpfy Docs",
-    url: "https://docs.mcpfy.ai/mcp",
-    desc: "Search the SDK and Cloud documentation from your coding agent, so it writes against the current API instead of guessing.",
+    name: "Email",
+    url: site.email,
+    desc: "The fastest way to reach me. Happy to talk about agents or retrieval even when it isn't a pitch.",
   },
 ];
 
-/** Documentation entry points, grouped the way the docs are. */
+/** Site index, grouped the way the playbook reads. */
 export const docsGroups = [
   {
     name: "Start here",
     links: [
-      { label: "Quickstart", href: "/docs" },
-      { label: "Creating servers", href: "/docs" },
-      { label: "Connect an existing server", href: "/docs" },
-      { label: "Templates", href: "/templates" },
+      { label: "Selected work", href: "/work" },
+      { label: "Experience", href: "/experience" },
+      { label: "Stack", href: "/stack" },
+      { label: "Playbook", href: "/playbook" },
     ],
   },
   {
-    name: "Cloud",
+    name: "Focus",
     links: [
-      { label: "Deployments", href: "/cloud" },
-      { label: "Environment variables", href: "/cloud" },
-      { label: "Domains", href: "/cloud" },
-      { label: "Usage & traffic", href: "/cloud" },
+      { label: "Paisa", href: "/work/paisa" },
+      { label: "NutriScan AI", href: "/work/nutritiscan-ai" },
+      { label: "Tiko", href: "/work/tiko" },
+      { label: "MCPfy Inspector", href: "/work/mcpfy-inspector" },
     ],
   },
   {
-    name: "Ship it",
+    name: "Elsewhere",
     links: [
-      { label: "Testing", href: "/platform/cross-client-testing" },
-      { label: "Publish checks", href: "/platform/publishing-checks" },
-      { label: "Submission pack", href: "/cloud" },
-      { label: "Connecting clients", href: "/docs" },
+      { label: "GitHub", href: site.github },
+      { label: "LinkedIn", href: site.linkedin },
+      { label: "X", href: site.x },
+      { label: "Email", href: `mailto:${site.email}` },
     ],
   },
 ];

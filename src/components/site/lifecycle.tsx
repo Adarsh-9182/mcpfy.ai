@@ -21,10 +21,10 @@ export function Lifecycle() {
         <div className="py-16 text-center md:py-24">
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-              From first commit to production.
+              From a question to an answer you can check.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground md:text-lg">
-              Every step of the MCP lifecycle. No extra tools.
+              Every layer of the stack. No invented numbers.
             </p>
           </Reveal>
         </div>

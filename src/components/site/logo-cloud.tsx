@@ -1,10 +1,9 @@
 import { Marquee } from "@/components/ui/marquee";
 import { FrameSection } from "./frame";
 import { trustedLogos } from "@/lib/content";
-import { site } from "@/lib/site";
 
 export function LogoCloud({
-  label = `Trusted by teams building on ${site.name} Cloud`,
+  label = "Tools I build with",
 }: {
   label?: string;
 }) {

@@ -29,12 +29,12 @@ export function Navbar() {
         {/* centered primary nav */}
         <NavigationMenu.Root
           delayDuration={80}
-          className="relative hidden md:block"
+          className="relative hidden lg:block"
         >
           <NavigationMenu.List className="flex items-center gap-1">
             <NavigationMenu.Item>
               <NavigationMenu.Trigger className={triggerClass}>
-                Platform
+                Work
                 <ChevronDown className="size-3.5 transition-transform duration-200 group-data-[state=open]:rotate-180" />
               </NavigationMenu.Trigger>
               <NavigationMenu.Content className="absolute left-0 top-0 w-auto">
@@ -44,7 +44,7 @@ export function Navbar() {
 
             <NavigationMenu.Item>
               <NavigationMenu.Trigger className={triggerClass}>
-                Solutions
+                Focus
                 <ChevronDown className="size-3.5 transition-transform duration-200 group-data-[state=open]:rotate-180" />
               </NavigationMenu.Trigger>
               <NavigationMenu.Content className="absolute left-0 top-0 w-auto">
@@ -84,27 +84,27 @@ export function Navbar() {
             className="hidden items-center gap-1.5 rounded-lg px-2 py-1.5 text-[15px] transition-colors hover:text-muted-foreground lg:inline-flex"
           >
             <GithubIcon className="size-[18px]" />
-            {site.stars}
+            GitHub
           </Link>
           <Link
-            href="/cloud"
+            href="/contact"
             className="inline-flex h-10 items-center rounded-full bg-foreground px-5 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
           >
-            Cloud
+            Get in touch
           </Link>
 
           <Dialog.Root open={open} onOpenChange={setOpen}>
             <Dialog.Trigger asChild>
               <button
-                className="inline-flex size-9 items-center justify-center rounded-lg border text-muted-foreground transition-colors hover:bg-accent md:hidden"
+                className="inline-flex size-9 items-center justify-center rounded-lg border text-muted-foreground transition-colors hover:bg-accent lg:hidden"
                 aria-label="Open menu"
               >
                 <Menu className="size-4" />
               </button>
             </Dialog.Trigger>
             <Dialog.Portal>
-              <Dialog.Overlay className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm md:hidden" />
-              <Dialog.Content className="fixed inset-y-0 right-0 z-50 flex w-[86%] max-w-sm flex-col overflow-y-auto border-l bg-background p-6 md:hidden">
+              <Dialog.Overlay className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm lg:hidden" />
+              <Dialog.Content className="fixed inset-y-0 right-0 z-50 flex w-[86%] max-w-sm flex-col overflow-y-auto border-l bg-background p-6 lg:hidden">
                 <div className="flex items-center justify-between">
                   <Dialog.Title asChild>
                     <Logo />
@@ -121,7 +121,7 @@ export function Navbar() {
                 <nav className="mt-8 flex flex-col gap-6">
                   <div>
                     <p className="pb-2 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
-                      Platform
+                      Work
                     </p>
                     <ul className="grid gap-0.5">
                       {platformCloud.map((i) => (
@@ -139,7 +139,7 @@ export function Navbar() {
                   </div>
                   <div>
                     <p className="pb-2 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
-                      Company
+                      Explore
                     </p>
                     <ul className="grid gap-0.5">
                       {navLinks.map((i) => (
@@ -160,11 +160,11 @@ export function Navbar() {
                 <div className="mt-auto flex items-center gap-2 pt-8">
                   <ThemeToggle className="rounded-full" />
                   <Link
-                    href="/signup"
+                    href="/contact"
                     onClick={() => setOpen(false)}
                     className="inline-flex h-11 flex-1 items-center justify-center rounded-full bg-foreground text-[15px] font-medium text-background"
                   >
-                    Start deploying
+                    Get in touch
                   </Link>
                 </div>
               </Dialog.Content>

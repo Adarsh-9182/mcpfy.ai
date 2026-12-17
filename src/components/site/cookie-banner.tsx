@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 
-const STORAGE_KEY = "mcpfy.cookie-consent";
+const STORAGE_KEY = "adarshbhardwaj.cookie-consent";
 
 /* A tiny external store so the banner can read localStorage without a
    setState-in-effect mount guard. */
@@ -63,7 +63,8 @@ export function CookieBanner() {
         >
           <p className="text-sm font-medium">Cookie preferences</p>
           <p className="mt-1.5 text-[13px] leading-relaxed text-muted-foreground">
-            We use cookies to improve your experience. See our{" "}
+            This site stores only your theme and this choice locally in your
+            browser — no analytics or tracking. See the{" "}
             <Link
               href="/legal/privacy"
               className="underline underline-offset-2 hover:text-foreground"
@@ -79,10 +80,10 @@ export function CookieBanner() {
               className="flex-1"
               onClick={() => decide("denied")}
             >
-              Deny
+              Dismiss
             </Button>
             <Button size="sm" className="flex-1" onClick={() => decide("accepted")}>
-              Accept all
+              Got it
             </Button>
           </div>
         </motion.div>

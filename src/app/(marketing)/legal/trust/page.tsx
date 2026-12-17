@@ -1,38 +1,43 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { LegalPage } from "@/components/site/legal-layout";
 
 export const metadata: Metadata = {
-  title: "Trust Center",
+  title: "Colophon",
   alternates: { canonical: "/legal/trust" },
 };
 
-export default function TrustPage() {
+export default function ColophonPage() {
   return (
-    <LegalPage title="Trust Center" updated="August 2026">
+    <LegalPage title="Colophon" updated="August 2026">
       <section>
-        <h2>Security practices</h2>
+        <h2>How this site is built</h2>
         <p>
-          A production trust center would document encryption in transit and at
-          rest, access controls, secret handling, and incident response.
+          Next.js 16 with the App Router, React 19, Tailwind CSS v4 and Radix
+          UI, with Motion for the small reveals. Type is Outfit for the
+          interface, Source Serif for accents and Geist Mono for code.
         </p>
         <ul>
-          <li>TLS everywhere, with certificates issued automatically.</li>
-          <li>Scoped credentials and least-privilege access for tools.</li>
-          <li>Audit logs for deploys and configuration changes.</li>
+          <li>Source lives on GitHub at Adarsh-9182.</li>
+          <li>Deployed on Vercel at adarshbhardwaj.space.</li>
+          <li>No analytics, no tracking, no third-party embeds on first load.</li>
         </ul>
       </section>
       <section>
-        <h2>Compliance</h2>
+        <h2>Colour and type</h2>
         <p>
-          This demo makes no compliance claims. A real platform would list its
-          certifications and reports here.
+          A light-first interface with a dark mode toggle. The layout is a
+          fixed-width blueprint frame with hairline rules, small cross ticks at
+          each section boundary and a warm gradient wash behind the hero.
         </p>
       </section>
       <section>
-        <h2>Reporting an issue</h2>
+        <h2>The rest of the work</h2>
         <p>
-          Security reports would go to a monitored disclosure address with a
-          published response window.
+          The projects described here — Paisa, NutriScan AI, Tiko, Playdeck,
+          Folio and the rest — are the real thing, linked to their live sites
+          and repositories. Read them at{" "}
+          <Link href="/work">adarshbhardwaj.space/work</Link>.
         </p>
       </section>
     </LegalPage>

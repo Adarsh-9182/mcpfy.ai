@@ -14,7 +14,6 @@ import { LogoCloud } from "./logo-cloud";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
 import { type PlatformPage } from "@/lib/platform";
 import { cn } from "@/lib/utils";
-import { site } from "@/lib/site";
 
 const gridIcons: Record<string, React.ComponentType<{ className?: string }>> = {
   server: Server,
@@ -27,7 +26,7 @@ const gridIcons: Record<string, React.ComponentType<{ className?: string }>> = {
 export function ProductPage({
   page,
   related,
-  relatedTitle = "Explore the rest of the platform",
+  relatedTitle = "Explore more work",
 }: {
   page: PlatformPage;
   related: { slug: string; navTitle: string; subtitle: string; href: string }[];
@@ -70,7 +69,7 @@ export function ProductPage({
         </div>
       </section>
 
-      <LogoCloud label="Our open source tools are used by developers at top companies" />
+      <LogoCloud label="The stack behind this project" />
 
       {/* four steps */}
       <FrameSection>
@@ -264,13 +263,13 @@ export function ProductPage({
           <Reveal delay={0.08}>
             <div className="flex flex-col items-center gap-3 sm:flex-row">
               <ShimmerButton asChild>
-                <Link href="/signup">Start deploying</Link>
+                <Link href="/work">View all work</Link>
               </ShimmerButton>
               <Link
-                href="/book-call"
+                href="/contact"
                 className="inline-flex h-[50px] items-center justify-center rounded-full border bg-background px-6 text-[15px] font-medium transition-colors hover:bg-accent"
               >
-                Book a call
+                Get in touch
               </Link>
             </div>
           </Reveal>
@@ -305,7 +304,7 @@ export function ProductPage({
             ))}
           </div>
           <p className="mt-10 text-[13px] text-muted-foreground">
-            Everything on {site.name} Cloud shares one pipeline.
+            Twelve systems, one rule: nothing is assumed that can be measured.
           </p>
         </div>
       </FrameSection>

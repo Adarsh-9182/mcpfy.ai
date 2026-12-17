@@ -1,11 +1,9 @@
 import { FrameSection } from "./frame";
 import { Reveal } from "./reveal";
 import { quickstart, alternatives } from "@/lib/content";
-import { site } from "@/lib/site";
 
 /**
- * Quick start: the exact commands that take you from nothing to a deployed
- * server, in both supported languages.
+ * Now & next: what I am building, and what I am open to.
  */
 export function Quickstart() {
   return (
@@ -13,11 +11,11 @@ export function Quickstart() {
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-            Quick start
+            Now &amp; next
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-            Scaffold a server, run it locally, and put it on a public MCP URL.
-            Three commands, either language.
+            Building Paisa, NutriScan AI and Yetsy Studio, and open to AI
+            engineering roles and contract work.
           </p>
         </Reveal>
 
@@ -54,14 +52,14 @@ export function Quickstart() {
   );
 }
 
-/** The case for the SDK, grouped by what you are actually doing. */
+/** The case for how I work, grouped by what the work is doing. */
 export function Alternatives() {
   return (
     <FrameSection>
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl">
-            Why {site.name} over the alternatives
+            How I work
           </h2>
         </Reveal>
         <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-16">
