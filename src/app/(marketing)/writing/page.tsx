@@ -19,7 +19,7 @@ const posts = [
     date: "2026-09-18",
     tag: "Engineering",
     read: "8 min",
-    href: "/work/paisa",
+    href: "/projects/paisa",
   },
   {
     title: "A health agent that fails closed",
@@ -28,7 +28,7 @@ const posts = [
     date: "2026-09-02",
     tag: "Safety",
     read: "9 min",
-    href: "/work/nutritiscan-ai",
+    href: "/projects/nutritiscan-ai",
   },
   {
     title: "A 60-second limit, and what it changed",
@@ -37,7 +37,7 @@ const posts = [
     date: "2026-08-21",
     tag: "Build notes",
     read: "6 min",
-    href: "/work/talktin",
+    href: "/projects/talktin",
   },
   {
     title: "Pointing is measured, not assumed",
@@ -46,7 +46,7 @@ const posts = [
     date: "2026-08-08",
     tag: "Benchmark",
     read: "11 min",
-    href: "/work/tiko",
+    href: "/projects/tiko",
   },
   {
     title: "When ₹26 hides inside ₹32,42,600",
@@ -55,7 +55,7 @@ const posts = [
     date: "2026-07-24",
     tag: "Grounding",
     read: "7 min",
-    href: "/work/agent-framework",
+    href: "/projects/agent-framework",
   },
   {
     title: "Thirty PDF tools, zero uploads",
@@ -64,7 +64,7 @@ const posts = [
     date: "2026-07-10",
     tag: "Privacy",
     read: "5 min",
-    href: "/work/folio",
+    href: "/projects/folio",
   },
 ];
 

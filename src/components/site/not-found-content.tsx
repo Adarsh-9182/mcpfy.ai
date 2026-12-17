@@ -24,7 +24,7 @@ export function NotFoundContent() {
             <Link href="/">Back home</Link>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <Link href="/work">See the work</Link>
+            <Link href="/projects">See the work</Link>
           </Button>
         </div>
       </div>

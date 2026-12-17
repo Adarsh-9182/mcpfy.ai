@@ -1,10 +1,12 @@
 import type { NextConfig } from "next";
+import { portfolioBasePath } from "./src/lib/site";
 
 const nextConfig: NextConfig = {
   // The parent directory contains a stray lockfile; pin the workspace root so
   // Turbopack does not walk up and infer the wrong project root.
   turbopack: { root: process.cwd() },
   reactStrictMode: true,
+  basePath: portfolioBasePath,
   async redirects() {
     return [
       { source: "/book-call", destination: "/contact", permanent: false },
@@ -14,16 +16,16 @@ const nextConfig: NextConfig = {
       { source: "/customers", destination: "/experience", permanent: false },
       { source: "/pricing", destination: "/stack", permanent: false },
       { source: "/blog", destination: "/writing", permanent: false },
-      { source: "/templates", destination: "/work", permanent: false },
-      { source: "/mcp-use", destination: "/work", permanent: false },
-      { source: "/sdk", destination: "/work", permanent: false },
-      { source: "/vibe", destination: "/work", permanent: false },
-      { source: "/inspector", destination: "/work/mcpfy-inspector", permanent: false },
-      { source: "/platform/:slug", destination: "/work/:slug", permanent: false },
-      { source: "/cloud", destination: "/work", permanent: false },
+      { source: "/templates", destination: "/projects", permanent: false },
+      { source: "/mcp-use", destination: "/projects", permanent: false },
+      { source: "/sdk", destination: "/projects", permanent: false },
+      { source: "/vibe", destination: "/projects", permanent: false },
+      { source: "/inspector", destination: "/projects/mcpfy-inspector", permanent: false },
+      { source: "/platform/:slug", destination: "/projects/:slug", permanent: false },
+      { source: "/cloud", destination: "/projects", permanent: false },
       { source: "/signup", destination: "/contact", permanent: false },
-      { source: "/dashboard", destination: "/work", permanent: false },
-      { source: "/dashboard/:path*", destination: "/work", permanent: false },
+      { source: "/dashboard", destination: "/projects", permanent: false },
+      { source: "/dashboard/:path*", destination: "/projects", permanent: false },
       { source: "/privacy", destination: "/legal/privacy", permanent: false },
       { source: "/terms", destination: "/legal/terms", permanent: false },
     ];

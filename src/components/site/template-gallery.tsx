@@ -75,12 +75,12 @@ export function TemplateGallery() {
                   className="group flex flex-col rounded-xl border bg-card/40 p-5 transition-colors hover:bg-card"
                 >
                   <Link
-                    href={`/work/${t.slug}`}
+                    href={`/projects/${t.slug}`}
                     className="mb-5 block h-28 rounded-lg border bg-background/60 bg-grid"
                     aria-label={`Open ${t.name}`}
                   />
                   <div className="flex items-start justify-between gap-3">
-                    <Link href={`/work/${t.slug}`} className="text-sm font-medium hover:underline underline-offset-2">
+                    <Link href={`/projects/${t.slug}`} className="text-sm font-medium hover:underline underline-offset-2">
                       {t.name}
                     </Link>
                     <span className="rounded-md border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
@@ -120,7 +120,7 @@ export function TemplateGallery() {
                       </Link>
                     )}
                     <Link
-                      href={`/work/${t.slug}`}
+                      href={`/projects/${t.slug}`}
                       className="ml-auto inline-flex items-center gap-1 text-[13px] font-medium transition-opacity hover:opacity-70"
                     >
                       View project <ArrowUpRight className="size-3.5" />

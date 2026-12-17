@@ -18,7 +18,7 @@ export async function generateMetadata({
   return {
     title: page.navTitle,
     description: page.subtitle,
-    alternates: { canonical: `/work/${slug}` },
+    alternates: { canonical: `/projects/${slug}` },
   };
 }
 
@@ -40,7 +40,7 @@ export default async function ProjectPage({
         slug: p.slug,
         navTitle: p.navTitle,
         subtitle: p.subtitle,
-        href: `/work/${p.slug}`,
+        href: `/projects/${p.slug}`,
       })),
     {
       slug: "contact",

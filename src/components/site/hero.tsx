@@ -167,7 +167,7 @@ export function Hero() {
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <ShimmerButton asChild>
-              <Link href="/work">View selected work</Link>
+              <Link href="/projects">View selected work</Link>
             </ShimmerButton>
             <Link
               href="/contact"

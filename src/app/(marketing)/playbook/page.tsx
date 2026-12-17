@@ -19,11 +19,11 @@ const groups = [
     title: "Systems",
     desc: "Agent architectures, grounding libraries and developer tools.",
     links: [
-      { label: "Paisa", href: "/work/paisa" },
-      { label: "NutriScan AI", href: "/work/nutritiscan-ai" },
-      { label: "agent-framework", href: "/work/agent-framework" },
-      { label: "cited-retrieval", href: "/work/cited-retrieval" },
-      { label: "MCPfy Inspector", href: "/work/mcpfy-inspector" },
+      { label: "Paisa", href: "/projects/paisa" },
+      { label: "NutriScan AI", href: "/projects/nutritiscan-ai" },
+      { label: "agent-framework", href: "/projects/agent-framework" },
+      { label: "cited-retrieval", href: "/projects/cited-retrieval" },
+      { label: "MCPfy Inspector", href: "/projects/mcpfy-inspector" },
     ],
   },
   {
@@ -31,11 +31,11 @@ const groups = [
     title: "Products",
     desc: "Shipped products, from a browser arcade to a PDF workbench.",
     links: [
-      { label: "Playdeck", href: "/work/playdeck" },
-      { label: "Tiko", href: "/work/tiko" },
-      { label: "Talktin", href: "/work/talktin" },
-      { label: "Zylo", href: "/work/zylo" },
-      { label: "Harness", href: "/work/harness" },
+      { label: "Playdeck", href: "/projects/playdeck" },
+      { label: "Tiko", href: "/projects/tiko" },
+      { label: "Talktin", href: "/projects/talktin" },
+      { label: "Zylo", href: "/projects/zylo" },
+      { label: "Harness", href: "/projects/harness" },
     ],
   },
   {

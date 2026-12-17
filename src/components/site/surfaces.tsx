@@ -124,7 +124,7 @@ export function Surfaces() {
             </div>
 
             <Link
-              href="/work"
+              href="/projects"
               className="mt-10 inline-flex h-12 items-center gap-2 rounded-full bg-foreground px-6 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
             >
               See selected work <ArrowRight className="size-4" />

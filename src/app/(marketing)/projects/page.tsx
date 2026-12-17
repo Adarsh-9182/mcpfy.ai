@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Work",
   description:
     "Twelve systems, one rule: Yetsy Studio, NutriScan AI, Paisa, Playdeck, Tiko, Talktin, Zylo, Folio, Harness, agent-framework, cited-retrieval and the MCPfy Inspector.",
-  alternates: { canonical: "/work" },
+  alternates: { canonical: "/projects" },
 };
 
 export default function WorkPage() {

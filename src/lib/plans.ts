@@ -24,7 +24,7 @@ export const stackGroups: StackGroup[] = [
     focus: "Daily drivers: TypeScript, Python and SQL",
     blurb: "From typed frontends to FastAPI services and PyTorch notebooks.",
     cta: "See the work",
-    href: "/work",
+    href: "/projects",
     items: ["Python", "TypeScript", "JavaScript", "Java", "C++", "SQL"],
   },
   {
@@ -35,7 +35,7 @@ export const stackGroups: StackGroup[] = [
     focus: "Prompt design · tool calling · structured output",
     blurb: "Multi-agent orchestration, retrieval pipelines, vector search and grounded generation — with a deterministic layer underneath.",
     cta: "See AI projects",
-    href: "/work/paisa",
+    href: "/projects/paisa",
     featured: true,
     items: [
       "Multi-agent orchestration",

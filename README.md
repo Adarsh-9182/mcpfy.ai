@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000/work. The public portfolio is served at https://adarshbhardwaj.space/work.
 
 ## Scripts
 
@@ -27,17 +27,17 @@ Open http://localhost:3000.
 
 | Route | Description |
 | --- | --- |
-| `/` | Home — hero, selected systems, principles, lifecycle, stats, FAQ and contact CTA |
-| `/work` | Searchable grid of all twelve systems |
-| `/work/[slug]` | Project detail page for each system |
-| `/experience` | Roles at octuedit, Bodhx.ai and MCPfy.ai, plus founding Yetsy Studio, NutriScan AI and Paisa |
-| `/stack` | Toolkit, grouped by layer |
-| `/writing` | Engineering notes and project write-ups |
-| `/playbook` | How I build — grounding, safety, inspection and shipping |
-| `/contact` | Contact form (opens your mail app) and links |
-| `/legal/privacy` | Privacy notes |
-| `/legal/terms` | Terms of use |
-| `/legal/trust` | Colophon |
+| `/work` | Home — hero, selected systems, principles, lifecycle, stats, FAQ and contact CTA |
+| `/work/projects` | Searchable grid of all twelve systems |
+| `/work/projects/[slug]` | Project detail page for each system |
+| `/work/experience` | Roles at octuedit, Bodhx.ai and MCPfy.ai, plus founding Yetsy Studio, NutriScan AI and Paisa |
+| `/work/stack` | Toolkit, grouped by layer |
+| `/work/writing` | Engineering notes and project write-ups |
+| `/work/playbook` | How I build — grounding, safety, inspection and shipping |
+| `/work/contact` | Contact form (opens your mail app) and links |
+| `/work/legal/privacy` | Privacy notes |
+| `/work/legal/terms` | Terms of use |
+| `/work/legal/trust` | Colophon |
 
 Old marketing routes (`/templates`, `/pricing`, `/customers`, `/blog`, `/docs`,
 `/platform/:slug`, `/inspector`, `/sdk`, `/vibe`) redirect to their portfolio

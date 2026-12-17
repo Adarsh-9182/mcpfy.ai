@@ -13,7 +13,7 @@ const entries: Entry[] = [
   { path: "", changeFrequency: "weekly", priority: 1.0 },
 
   // Main pages.
-  { path: "/work", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/projects", changeFrequency: "weekly", priority: 0.9 },
   { path: "/experience", changeFrequency: "monthly", priority: 0.8 },
   { path: "/stack", changeFrequency: "monthly", priority: 0.7 },
   { path: "/writing", changeFrequency: "weekly", priority: 0.7 },
@@ -30,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const buildDate = new Date();
 
   const projectEntries: Entry[] = projects.map((p) => ({
-    path: `/work/${p.slug}`,
+    path: `/projects/${p.slug}`,
     changeFrequency: "monthly",
     priority: 0.8,
   }));

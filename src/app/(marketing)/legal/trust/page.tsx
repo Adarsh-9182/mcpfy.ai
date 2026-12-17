@@ -19,7 +19,7 @@ export default function ColophonPage() {
         </p>
         <ul>
           <li>Source lives on GitHub at Adarsh-9182.</li>
-          <li>Deployed on Vercel at adarsh-portfolio-next.vercel.app.</li>
+          <li>Deployed on Vercel at adarshbhardwaj.space/work.</li>
           <li>No analytics, no tracking, no third-party embeds on first load.</li>
         </ul>
       </section>
@@ -37,7 +37,7 @@ export default function ColophonPage() {
           The projects described here — Paisa, NutriScan AI, Tiko, Playdeck,
           Folio and the rest — are the real thing, linked to their live sites
           and repositories. Read them at{" "}
-          <Link href="/work">adarsh-portfolio-next.vercel.app/work</Link>.
+          <Link href="/projects">adarshbhardwaj.space/work/projects</Link>.
         </p>
       </section>
     </LegalPage>

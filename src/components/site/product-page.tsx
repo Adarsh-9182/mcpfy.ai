@@ -263,7 +263,7 @@ export function ProductPage({
           <Reveal delay={0.08}>
             <div className="flex flex-col items-center gap-3 sm:flex-row">
               <ShimmerButton asChild>
-                <Link href="/work">View all work</Link>
+                <Link href="/projects">View all work</Link>
               </ShimmerButton>
               <Link
                 href="/contact"

@@ -65,7 +65,7 @@ export const productPages: Record<string, PlatformPage> = {
     subtitle:
       "The grounding machinery from Paisa, generalised into a library: a tool registry that keeps each function beside the schema the model reads, an orchestrator that routes every call through itself, and a verifier that rejects any answer stating a figure no tool returned.",
     primaryCta: { label: "View on GitHub", href: "https://github.com/Adarsh-9182/agent-framework" },
-    secondaryCta: { label: "See Paisa", href: "/work/paisa" },
+    secondaryCta: { label: "See Paisa", href: "/projects/paisa" },
     wash: "from-sky-100 via-blue-100 to-zinc-200 dark:from-sky-950 dark:via-blue-950 dark:to-zinc-900",
     stepsTitle: "Three pieces, one rule",
     steps: [

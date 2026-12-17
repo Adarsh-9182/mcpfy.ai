@@ -65,7 +65,7 @@ export function FinalCta() {
                     </div>
                   ))}
                 </div>
-                <Pill href="/work">See all work</Pill>
+                <Pill href="/projects">See all work</Pill>
               </div>
             </Reveal>
 
@@ -125,7 +125,7 @@ export function FinalCta() {
                     </div>
                   ))}
                 </div>
-                <Pill href="/work">Browse the work</Pill>
+                <Pill href="/projects">Browse the work</Pill>
               </div>
             </Reveal>
           </div>

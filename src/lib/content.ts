@@ -17,56 +17,56 @@ export const platformCloud: MenuItem[] = [
   {
     title: "Yetsy Studio",
     desc: "A native video editor with film planning, shot generation and an editing agent.",
-    href: "/work/yetsy-studio",
+    href: "/projects/yetsy-studio",
     icon: "sparkles",
     tile: "from-emerald-100 to-green-200 dark:from-emerald-500/25 dark:to-green-500/10",
   },
   {
     title: "Paisa",
     desc: "AI CFO and AI-native ERP. The model never computes a number.",
-    href: "/work/paisa",
+    href: "/projects/paisa",
     icon: "chart",
     tile: "from-teal-100 to-emerald-200 dark:from-teal-500/25 dark:to-emerald-500/10",
   },
   {
     title: "NutriScan AI",
     desc: "AI health agent with a deterministic clinical safety layer.",
-    href: "/work/nutritiscan-ai",
+    href: "/projects/nutritiscan-ai",
     icon: "flask",
     tile: "from-rose-100 to-pink-200 dark:from-rose-500/25 dark:to-pink-500/10",
   },
   {
     title: "Playdeck",
     desc: "A browser arcade with 20 original games.",
-    href: "/work/playdeck",
+    href: "/projects/playdeck",
     icon: "sparkles",
     tile: "from-lime-100 to-stone-200 dark:from-lime-500/20 dark:to-stone-500/10",
   },
   {
     title: "Tiko",
     desc: "A cursor buddy that looks, talks and points.",
-    href: "/work/tiko",
+    href: "/projects/tiko",
     icon: "search",
     tile: "from-slate-100 to-indigo-200 dark:from-slate-500/25 dark:to-indigo-500/10",
   },
   {
     title: "Talktin",
     desc: "An AI voice studio built around a 60-second limit.",
-    href: "/work/talktin",
+    href: "/projects/talktin",
     icon: "chat",
     tile: "from-sky-100 to-blue-200 dark:from-sky-500/25 dark:to-blue-500/10",
   },
   {
     title: "Zylo",
     desc: "E-commerce for the parts that are actually hard.",
-    href: "/work/zylo",
+    href: "/projects/zylo",
     icon: "cloud",
     tile: "from-amber-100 to-orange-200 dark:from-amber-500/25 dark:to-orange-500/10",
   },
   {
     title: "Folio",
     desc: "Thirty PDF tools, and the file never leaves the device.",
-    href: "/work/folio",
+    href: "/projects/folio",
     icon: "checks",
     tile: "from-violet-100 to-purple-200 dark:from-violet-500/25 dark:to-purple-500/10",
   },
@@ -77,13 +77,13 @@ export const platformOpenSource = [
   {
     title: "agent-framework",
     desc: "Agents that cannot invent a fact — the grounding machinery extracted from Paisa.",
-    href: "/work/agent-framework",
+    href: "/projects/agent-framework",
     tags: ["TS"],
   },
   {
     title: "cited-retrieval",
     desc: "Retrieval you can cite, and that answers the same way twice.",
-    href: "/work/cited-retrieval",
+    href: "/projects/cited-retrieval",
     tags: ["TS"],
   },
 ];
@@ -93,12 +93,12 @@ export const solutionsMenu = [
   {
     title: "AI for money & health",
     desc: "Paisa and NutriScan AI — the two places a wrong answer costs the most.",
-    href: "/work/paisa",
+    href: "/projects/paisa",
   },
   {
     title: "Products & tools",
     desc: "Yetsy Studio, Playdeck, Folio, Harness, Tiko and the rest of the twelve systems.",
-    href: "/work",
+    href: "/projects",
   },
 ];
 
@@ -150,9 +150,9 @@ export const lifecycle: LifecycleStage[] = [
     title: "Agent systems for money and health.",
     body: "Paisa and NutriScan share one shape: a question enters at the top, a supervisor routes it to the specialist that owns it, and the work drops into a deterministic engine below — where the model gets no vote.",
     cards: [
-      { title: "Supervisor", desc: "Routes each question to the specialist that owns it.", cta: { label: "See Paisa", href: "/work/paisa" } },
-      { title: "Specialists", desc: "Each one sees only the slice of the record it needs.", cta: { label: "See NutriScan", href: "/work/nutritiscan-ai" } },
-      { title: "Engine", desc: "Straight lines below the model: ledger, triage, rules.", cta: { label: "See all work", href: "/work" } },
+      { title: "Supervisor", desc: "Routes each question to the specialist that owns it.", cta: { label: "See Paisa", href: "/projects/paisa" } },
+      { title: "Specialists", desc: "Each one sees only the slice of the record it needs.", cta: { label: "See NutriScan", href: "/projects/nutritiscan-ai" } },
+      { title: "Engine", desc: "Straight lines below the model: ledger, triage, rules.", cta: { label: "See all work", href: "/projects" } },
     ],
   },
   {
@@ -161,9 +161,9 @@ export const lifecycle: LifecycleStage[] = [
     title: "The model never computes a number.",
     body: "In Paisa, balances are projections over an append-only journal. The assistant's only job is to call the right tool and explain what came back. A verifier then checks every figure in the answer against the tool outputs from that turn — anything untraceable is rejected and rewritten, or not sent at all.",
     cards: [
-      { title: "Append-only journal", desc: "Every balance is a projection over entries that are never rewritten.", cta: { label: "Read about Paisa", href: "/work/paisa" } },
-      { title: "Tool registry", desc: "Each function sits beside the schema the model reads.", cta: { label: "See agent-framework", href: "/work/agent-framework" } },
-      { title: "Verifier", desc: "A figure no tool returned never makes it into an answer.", cta: { label: "See cited-retrieval", href: "/work/cited-retrieval" } },
+      { title: "Append-only journal", desc: "Every balance is a projection over entries that are never rewritten.", cta: { label: "Read about Paisa", href: "/projects/paisa" } },
+      { title: "Tool registry", desc: "Each function sits beside the schema the model reads.", cta: { label: "See agent-framework", href: "/projects/agent-framework" } },
+      { title: "Verifier", desc: "A figure no tool returned never makes it into an answer.", cta: { label: "See cited-retrieval", href: "/projects/cited-retrieval" } },
     ],
   },
   {
@@ -172,8 +172,8 @@ export const lifecycle: LifecycleStage[] = [
     title: "Fail closed, not open.",
     body: "NutriScan puts deterministic triage before the model reasons. A model may raise suspicion; nothing it says can lower a rule-derived verdict. On error the clinical safety layer fails closed, and the turn can end outright.",
     cards: [
-      { title: "Deterministic triage", desc: "Rules run first, before a single token of reasoning.", cta: { label: "Explore NutriScan", href: "/work/nutritiscan-ai" } },
-      { title: "Structured clinical state", desc: "Symptoms, history and diet kept as data — not as chat.", cta: { label: "Read the project", href: "/work/nutritiscan-ai" } },
+      { title: "Deterministic triage", desc: "Rules run first, before a single token of reasoning.", cta: { label: "Explore NutriScan", href: "/projects/nutritiscan-ai" } },
+      { title: "Structured clinical state", desc: "Symptoms, history and diet kept as data — not as chat.", cta: { label: "Read the project", href: "/projects/nutritiscan-ai" } },
       { title: "Fail-closed escalation", desc: "When in doubt, escalate to a human instead of guessing.", cta: { label: "See the playbook", href: "/playbook" } },
     ],
   },
@@ -183,8 +183,8 @@ export const lifecycle: LifecycleStage[] = [
     title: "See exactly what the model saw.",
     body: "Most MCP bugs are not in the model — they are a schema that does not match the handler, or a tool that silently returns nothing. I built the Inspector during the MCPfy.ai internship to make that visible instead of leaving it to be inferred from an agent behaving oddly.",
     cards: [
-      { title: "MCPfy Inspector", desc: "Connect, see the tools a server exposes, call them, read what comes back.", cta: { label: "Open the Inspector", href: "/work/mcpfy-inspector" } },
-      { title: "Measured, not assumed", desc: "Tiko's pointing benchmark: 93 checks, 27 of 27 label hits.", cta: { label: "See Tiko", href: "/work/tiko" } },
+      { title: "MCPfy Inspector", desc: "Connect, see the tools a server exposes, call them, read what comes back.", cta: { label: "Open the Inspector", href: "/projects/mcpfy-inspector" } },
+      { title: "Measured, not assumed", desc: "Tiko's pointing benchmark: 93 checks, 27 of 27 label hits.", cta: { label: "See Tiko", href: "/projects/tiko" } },
       { title: "Regression coverage", desc: "Every fix lands with a test that would have caught it.", cta: { label: "Browse the stack", href: "/stack" } },
     ],
   },
@@ -194,9 +194,9 @@ export const lifecycle: LifecycleStage[] = [
     title: "From a sentence to a live product.",
     body: "The rest of the work is shipping: a browser arcade with 20 original games, thirty PDF tools that never upload your file, a context workspace for Claude and ChatGPT, a voice studio built around a 60-second limit, and a cursor buddy that points at the button you need.",
     cards: [
-      { title: "Playdeck", desc: "Twenty original games, email accounts and a one-time membership.", cta: { label: "Play the arcade", href: "/work/playdeck" } },
-      { title: "Folio", desc: "Thirty PDF tools running in the browser on pdf.js and pdf-lib.", cta: { label: "Open Folio", href: "/work/folio" } },
-      { title: "Harness", desc: "A brief builder and local context app for Claude and ChatGPT.", cta: { label: "See Harness", href: "/work/harness" } },
+      { title: "Playdeck", desc: "Twenty original games, email accounts and a one-time membership.", cta: { label: "Play the arcade", href: "/projects/playdeck" } },
+      { title: "Folio", desc: "Thirty PDF tools running in the browser on pdf.js and pdf-lib.", cta: { label: "Open Folio", href: "/projects/folio" } },
+      { title: "Harness", desc: "A brief builder and local context app for Claude and ChatGPT.", cta: { label: "See Harness", href: "/projects/harness" } },
     ],
   },
 ];
@@ -234,7 +234,7 @@ export const stats: {
     value: "237",
     label: "tests behind Paisa — a double-entry ledger where the model never computes a number.",
     links: [
-      { label: "Paisa", href: "/work/paisa" },
+      { label: "Paisa", href: "/projects/paisa" },
       { label: "Vitest", href: "/stack" },
     ],
   },
@@ -242,14 +242,14 @@ export const stats: {
     value: "93",
     label: "checks behind Tiko's pointing benchmark — with 27 of 27 label hits on target.",
     links: [
-      { label: "Tiko", href: "/work/tiko" },
+      { label: "Tiko", href: "/projects/tiko" },
       { label: "Swift", href: "/stack" },
     ],
   },
   {
     value: "12",
     label: "systems shipped, one rule: nothing is assumed that can be measured.",
-    links: [{ label: "View work", href: "/work" }],
+    links: [{ label: "View work", href: "/projects" }],
   },
 ];
 
@@ -312,7 +312,7 @@ export const footerColumns = [
   {
     title: "Pages",
     links: [
-      { label: "Work", href: "/work" },
+      { label: "Work", href: "/projects" },
       { label: "Experience", href: "/experience" },
       { label: "Stack", href: "/stack" },
       { label: "Writing", href: "/writing" },
@@ -323,23 +323,23 @@ export const footerColumns = [
   {
     title: "Projects",
     links: [
-      { label: "Yetsy Studio", href: "/work/yetsy-studio" },
-      { label: "Paisa", href: "/work/paisa" },
-      { label: "NutriScan AI", href: "/work/nutritiscan-ai" },
-      { label: "Playdeck", href: "/work/playdeck" },
-      { label: "Tiko", href: "/work/tiko" },
-      { label: "All work", href: "/work" },
+      { label: "Yetsy Studio", href: "/projects/yetsy-studio" },
+      { label: "Paisa", href: "/projects/paisa" },
+      { label: "NutriScan AI", href: "/projects/nutritiscan-ai" },
+      { label: "Playdeck", href: "/projects/playdeck" },
+      { label: "Tiko", href: "/projects/tiko" },
+      { label: "All work", href: "/projects" },
     ],
   },
   {
     title: "Open source",
     links: [
-      { label: "agent-framework", href: "/work/agent-framework" },
-      { label: "cited-retrieval", href: "/work/cited-retrieval" },
-      { label: "Paisa", href: "/work/paisa" },
-      { label: "Tiko", href: "/work/tiko" },
-      { label: "Zylo", href: "/work/zylo" },
-      { label: "Harness", href: "/work/harness" },
+      { label: "agent-framework", href: "/projects/agent-framework" },
+      { label: "cited-retrieval", href: "/projects/cited-retrieval" },
+      { label: "Paisa", href: "/projects/paisa" },
+      { label: "Tiko", href: "/projects/tiko" },
+      { label: "Zylo", href: "/projects/zylo" },
+      { label: "Harness", href: "/projects/harness" },
     ],
   },
   {
@@ -501,7 +501,7 @@ export const docsGroups = [
   {
     name: "Start here",
     links: [
-      { label: "Selected work", href: "/work" },
+      { label: "Selected work", href: "/projects" },
       { label: "Experience", href: "/experience" },
       { label: "Stack", href: "/stack" },
       { label: "Playbook", href: "/playbook" },
@@ -510,10 +510,10 @@ export const docsGroups = [
   {
     name: "Focus",
     links: [
-      { label: "Paisa", href: "/work/paisa" },
-      { label: "NutriScan AI", href: "/work/nutritiscan-ai" },
-      { label: "Tiko", href: "/work/tiko" },
-      { label: "MCPfy Inspector", href: "/work/mcpfy-inspector" },
+      { label: "Paisa", href: "/projects/paisa" },
+      { label: "NutriScan AI", href: "/projects/nutritiscan-ai" },
+      { label: "Tiko", href: "/projects/tiko" },
+      { label: "MCPfy Inspector", href: "/projects/mcpfy-inspector" },
     ],
   },
   {
