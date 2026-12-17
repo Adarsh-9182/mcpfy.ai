@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
-import { portfolioBasePath } from "./src/lib/site";
+import { projects } from "./src/lib/projects";
+import { portfolioBasePath, site } from "./src/lib/site";
 
 const nextConfig: NextConfig = {
   // The parent directory contains a stray lockfile; pin the workspace root so
@@ -9,6 +10,12 @@ const nextConfig: NextConfig = {
   basePath: portfolioBasePath,
   async redirects() {
     return [
+      ...projects.map(({ slug }) => ({
+        source: `${portfolioBasePath}/${slug}`,
+        destination: `${site.url}/projects/${slug}`,
+        basePath: false as const,
+        permanent: true,
+      })),
       { source: "/book-call", destination: "/contact", permanent: false },
       { source: "/developers", destination: "/playbook", permanent: false },
       { source: "/docs", destination: "/playbook", permanent: false },

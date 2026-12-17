@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { site } from "@/lib/site";
 import { Hero } from "@/components/site/hero";
 import { LogoCloud } from "@/components/site/logo-cloud";
 import { HomeExperience } from "@/components/site/experience-section";
@@ -13,7 +14,7 @@ import { Faq } from "@/components/site/faq";
 import { FinalCta } from "@/components/site/final-cta";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/" },
+  alternates: { canonical: site.url },
 };
 
 export default function Home() {
