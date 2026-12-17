@@ -7,12 +7,12 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Get in touch with ${site.name} about AI engineering roles, contract work or agent systems.`,
+  description: `Discuss AI engineering, product development, or integrations with ${site.name}.`,
   alternates: { canonical: "/contact" },
 };
 
 const points = [
-  "AI engineering, fullstack and agent-system roles — full-time or contract.",
+  "AI agents, retrieval systems, and evaluations.",
   "Zero-to-one builds, integrations and product demos for AI products.",
   "Questions about Paisa, NutriScan AI or any of the open-source libraries.",
 ];
@@ -33,14 +33,14 @@ export default function ContactPage() {
             Let&apos;s <span className="font-serif italic font-normal">talk</span>
           </>
         }
-        subtitle="Tell me what you are building — or just say hello. Email is the fastest way to reach me, and I reply to every real message."
+        subtitle="Tell us what you want to build, what you already have, and when you want to launch."
       />
 
       <Section className="border-t-0">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
           <div>
             <h2 className="text-xl font-semibold tracking-tight">
-              What I am open to
+              Projects we take on
             </h2>
             <ul className="mt-6 space-y-4">
               {points.map((p) => (

@@ -269,7 +269,7 @@ export function ProductPage({
                 href="/contact"
                 className="inline-flex h-[50px] items-center justify-center rounded-full border bg-background px-6 text-[15px] font-medium transition-colors hover:bg-accent"
               >
-                Get in touch
+                Discuss a project
               </Link>
             </div>
           </Reveal>

@@ -15,8 +15,7 @@ export function Footer() {
               © {new Date().getFullYear()} {site.name}. All rights reserved.
             </p>
             <p className="max-w-xs text-[13px] leading-relaxed text-muted-foreground/80">
-              Fullstack + AI engineer, marketer and video creator. Building
-              agent systems for money and health.
+              Independent agency for AI engineering and product development.
             </p>
             <ThemeToggle className="mt-1 rounded-full" />
           </div>

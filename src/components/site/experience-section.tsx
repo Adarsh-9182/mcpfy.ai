@@ -147,12 +147,11 @@ export function HomeExperience() {
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-            Experience &amp; <span className="font-serif font-normal italic">founding</span>
+            Meet the <span className="font-serif font-normal italic">founder</span>
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-            Roles across AI engineering, agent workflows and growth — plus
-            Yetsy Studio, NutriScan AI and Paisa, the products I am building
-            from zero.
+            Adarsh Bhardwaj’s background in AI engineering and growth, and his work
+            founding Yetsy Studio, NutriScan AI, and Paisa.
           </p>
         </Reveal>
 

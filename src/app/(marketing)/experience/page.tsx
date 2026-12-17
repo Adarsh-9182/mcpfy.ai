@@ -68,7 +68,7 @@ export default function ExperiencePage() {
             </p>
             <Button asChild size="lg" className="mt-3">
               <Link href="/contact">
-                Get in touch <ArrowRight className="size-4" />
+                Discuss a project <ArrowRight className="size-4" />
               </Link>
             </Button>
           </div>

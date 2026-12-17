@@ -44,7 +44,7 @@ export default async function ProjectPage({
       })),
     {
       slug: "contact",
-      navTitle: "Get in touch",
+      navTitle: "Discuss a project",
       subtitle: "Open to AI engineering roles and contract work. Email is fastest.",
       href: "/contact",
     },

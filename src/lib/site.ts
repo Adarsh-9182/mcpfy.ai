@@ -1,15 +1,19 @@
 export const portfolioBasePath = "/work";
 
+const email = "adarshbhardwaj9182@gmail.com";
+
 export const site = {
-  name: "Adarsh Bhardwaj",
-  shortName: "Adarsh",
+  name: "Adarsh Bhardwaj Studio",
+  shortName: "the studio",
+  founder: "Adarsh Bhardwaj",
   domain: "adarshbhardwaj.space",
   url: `https://adarshbhardwaj.space${portfolioBasePath}`,
-  tagline: "Fullstack + AI engineer",
+  tagline: "Independent AI & Product Agency",
   description:
-    "Adarsh Bhardwaj is a fullstack and AI engineer, marketer and video creator. He builds agent systems for the two places a wrong answer costs you money and health — Paisa, NutriScan AI — plus Yetsy Studio, a native video editor, and the open tools underneath them.",
+    "Adarsh Bhardwaj Studio is an independent agency for AI agents, full-stack product development, and integrations. Explore our work and discuss your next project.",
   github: "https://github.com/Adarsh-9182",
   linkedin: "https://www.linkedin.com/in/adarsh-bhardwaj-925b31263",
   x: "https://x.com/adarshdevs",
-  email: "adarshbhardwaj9182@gmail.com",
+  email,
+  gmail: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`,
 } as const;

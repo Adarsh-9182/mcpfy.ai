@@ -3,16 +3,16 @@ import { ArrowRight, ArrowUp } from "lucide-react";
 import { FrameSection } from "./frame";
 import { Reveal } from "./reveal";
 import { GithubIcon } from "./icons";
+import { ShimmerButton } from "@/components/ui/shimmer-button";
 
 function Pill({ children, href }: { children: React.ReactNode; href: string }) {
   return (
-    <Link
-      href={href}
-      className="group inline-flex h-12 w-fit self-start items-center gap-2 rounded-full bg-foreground px-6 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
-    >
-      {children}
-      <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-    </Link>
+    <ShimmerButton asChild className="w-fit self-start">
+      <Link href={href}>
+        {children}
+        <ArrowRight aria-hidden="true" className="size-4" />
+      </Link>
+    </ShimmerButton>
   );
 }
 
@@ -73,21 +73,21 @@ export function FinalCta() {
             <Reveal delay={0.08}>
               <div className="flex h-full flex-col gap-5 px-0 py-8 md:px-6 md:py-0">
                 <div>
-                  <p className="text-[17px] font-medium">Open to roles &amp; contract</p>
+                  <p className="text-[17px] font-medium">Work with the studio</p>
                   <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">
-                    AI engineering, fullstack and agent work — from zero to
-                    shipped, in the product and in the demos.
+                    Bring an idea or an existing product. The studio can build an MVP,
+                    integrate AI into a workflow, or get a release ready.
                   </p>
                 </div>
                 <div className="relative flex-1 rounded-lg border bg-card p-3">
                   <p className="text-[13px] text-muted-foreground">
-                    AI engineering · fullstack · agents · contract
+                    AI agents · web and mobile apps · integrations
                   </p>
                   <span className="absolute bottom-3 right-3 grid size-8 place-items-center rounded-full bg-foreground text-background">
                     <ArrowUp className="size-4" />
                   </span>
                 </div>
-                <Pill href="/contact">Get in touch</Pill>
+                <Pill href="/contact">Discuss a project</Pill>
               </div>
             </Reveal>
 

@@ -11,11 +11,10 @@ export function Quickstart() {
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl lg:text-5xl">
-            Now &amp; next
+            What we build
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-            Building Paisa, NutriScan AI and Yetsy Studio, and open to AI
-            engineering roles and contract work.
+            Project work for teams that need to build a product or add AI to an existing workflow.
           </p>
         </Reveal>
 
@@ -59,7 +58,7 @@ export function Alternatives() {
       <div className="py-16 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl">
-            How I work
+            How we work
           </h2>
         </Reveal>
         <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-16">

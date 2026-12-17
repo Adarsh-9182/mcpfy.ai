@@ -22,14 +22,14 @@ export default function Home() {
     <>
       <Hero />
       <LogoCloud />
-      <HomeExperience />
+      <Quickstart />
       <Surfaces />
       <Comparison />
       <Lifecycle />
       <Alternatives />
       <Stats />
       <Testimonials />
-      <Quickstart />
+      <HomeExperience />
       <Resources />
       <LogoCloud label="Open source, tests and benchmarks behind the work" />
       <Faq />

@@ -86,12 +86,6 @@ export function Navbar() {
             <GithubIcon className="size-[18px]" />
             GitHub
           </Link>
-          <Link
-            href="/contact"
-            className="inline-flex h-10 items-center rounded-full bg-foreground px-5 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
-          >
-            Get in touch
-          </Link>
 
           <Dialog.Root open={open} onOpenChange={setOpen}>
             <Dialog.Trigger asChild>
@@ -159,13 +153,6 @@ export function Navbar() {
 
                 <div className="mt-auto flex items-center gap-2 pt-8">
                   <ThemeToggle className="rounded-full" />
-                  <Link
-                    href="/contact"
-                    onClick={() => setOpen(false)}
-                    className="inline-flex h-11 flex-1 items-center justify-center rounded-full bg-foreground text-[15px] font-medium text-background"
-                  >
-                    Get in touch
-                  </Link>
                 </div>
               </Dialog.Content>
             </Dialog.Portal>

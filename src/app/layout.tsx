@@ -62,15 +62,16 @@ export const metadata: Metadata = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
+  "@type": "Organization",
   name: site.name,
   url: site.url,
   email: `mailto:${site.email}`,
-  jobTitle: "Fullstack + AI engineer",
   description: site.description,
-  sameAs: [site.github, site.linkedin, site.x].filter((u) =>
-    u.startsWith("http"),
-  ),
+  founder: {
+    "@type": "Person",
+    name: site.founder,
+    sameAs: [site.github, site.linkedin, site.x],
+  },
 };
 
 export default function RootLayout({

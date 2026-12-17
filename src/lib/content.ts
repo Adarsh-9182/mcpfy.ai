@@ -301,8 +301,8 @@ export const faq = [
     a: "Many are: agent-framework, cited-retrieval, Paisa, NutriScan's agent and app repositories, Tiko, Talktin, Zylo and Harness all live on GitHub. Each project page links to its repository and live deployment where one exists.",
   },
   {
-    q: "How do I get in touch?",
-    a: "Email adarshbhardwaj9182@gmail.com — it is the fastest way to reach me. I am happy to talk about agents or retrieval even when it is not a pitch. You can also find me on GitHub, LinkedIn and X.",
+    q: "How do I start a project?",
+    a: "Email the studio with what you want to build, what you already have, and your timeline.",
   },
 ];
 
@@ -461,10 +461,10 @@ export const alternatives = [
   },
 ];
 
-/** What I'm doing now, and what I'm open to. Shown in the Quickstart layout. */
+/** Services and examples shown on the studio homepage. */
 export const quickstart = [
   {
-    lang: "Now",
+    lang: "Studio projects",
     steps: [
       { label: "Founding · Paisa", cmd: "Paisa — AI CFO and AI-native ERP" },
       { label: "Founding · NutriScan AI", cmd: "NutriScan AI — health agent with a clinical safety layer" },
@@ -473,11 +473,11 @@ export const quickstart = [
     ],
   },
   {
-    lang: "Open to",
+    lang: "Services",
     steps: [
-      { label: "Roles", cmd: "AI engineering · fullstack · agent systems" },
-      { label: "Contract", cmd: "0 → 1 builds · integrations · product demos" },
-      { label: "Contact", cmd: site.email },
+      { label: "AI agents", cmd: "Tool calling, retrieval, evaluations and safeguards" },
+      { label: "Product engineering", cmd: "Web and mobile apps, APIs and launch support" },
+      { label: "Integrations", cmd: "Connect an AI workflow to your existing data and tools" },
     ],
   },
 ];
@@ -492,7 +492,7 @@ export const officialServers = [
   {
     name: "Email",
     url: site.email,
-    desc: "The fastest way to reach me. Happy to talk about agents or retrieval even when it isn't a pitch.",
+    desc: "Share your project goals and timeline with the studio.",
   },
 ];
 

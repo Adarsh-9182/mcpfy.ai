@@ -5,7 +5,7 @@ import { Reveal } from "./reveal";
 import { officialServers, docsGroups } from "@/lib/content";
 
 /**
- * The two fastest ways to reach me, plus the site index.
+ * Studio links and site index.
  */
 export function Resources() {
   return (
@@ -14,11 +14,10 @@ export function Resources() {
         <div className="py-16 md:py-24">
           <Reveal>
             <h2 className="mx-auto max-w-3xl text-center text-3xl font-medium tracking-tight md:text-4xl">
-              Find me elsewhere
+              Find the studio
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-balance text-center text-base text-muted-foreground md:text-lg">
-              Email is the fastest way to reach me. The code, the demos and
-              the rest of the links live below.
+              Explore the code on GitHub or email the studio about a project.
             </p>
           </Reveal>
 

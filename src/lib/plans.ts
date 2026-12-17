@@ -70,7 +70,7 @@ export const stackGroups: StackGroup[] = [
     summary: "React · Next.js · React Native · Expo",
     focus: "FastAPI · Django · Node.js · Express · GraphQL · WebSockets",
     blurb: "Frontend, backend and deploy pipeline in one loop — from schema to interface to production.",
-    cta: "Get in touch",
+    cta: "Discuss a project",
     href: "/contact",
     items: [
       "React, Next.js, React Native, Expo",
