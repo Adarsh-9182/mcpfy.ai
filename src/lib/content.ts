@@ -381,7 +381,7 @@ export const templateCategories = [
 ];
 
 export const templates: Template[] = [
-  { name: "Yetsy Studio", slug: "yetsy-studio", desc: "A native video editor: film planning, shot generation, timeline editing and an agent beside the cut.", tags: ["Swift", "SwiftUI", "MCP"], category: "Products", live: "https://yetsyai.vercel.app/download", repo: "https://github.com/Adarsh-9182/yetsyai" },
+  { name: "Yetsy Studio", slug: "yetsy-studio", desc: "A native video editor: film planning, shot generation, timeline editing and an agent beside the cut.", tags: ["Swift", "SwiftUI", "MCP"], category: "Products", live: "https://yetsyai.vercel.app", repo: "https://github.com/Adarsh-9182/yetsyai" },
   { name: "NutriScan AI", slug: "nutritiscan-ai", desc: "AI health agent with a supervisor, specialist agents and a deterministic clinical safety layer.", tags: ["TypeScript", "Next.js", "Anthropic"], category: "Founding", live: "https://www.nutritiscan.com", repo: "https://github.com/Adarsh-9182/nutritiscan-ai" },
   { name: "Paisa", slug: "paisa", desc: "AI CFO and AI-native ERP: a double-entry ledger where the model never computes a number.", tags: ["TypeScript", "Anthropic", "Postgres"], category: "Founding", live: "https://www.askpaisaai.com", repo: "https://github.com/Adarsh-9182/paisa-core" },
   { name: "Playdeck", slug: "playdeck", desc: "A browser arcade with 20 original games, saved favorites and personal bests.", tags: ["Next.js", "Canvas", "Postgres"], category: "Products", live: "https://playdeck-arcade.vercel.app" },

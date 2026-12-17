@@ -6,6 +6,7 @@ export type PlatformPage = {
   subtitle: string;
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
+  officialWebsite?: string;
   /** Accent classes for the page's hero gradient wash. */
   wash: string;
   stepsTitle: string;
@@ -54,6 +55,7 @@ export const platformPages: PlatformPage[] = [
     title: "Your film. On your desktop.",
     subtitle:
       "A native desktop workspace for writing a film, generating or importing its shots, editing on a multitrack timeline and exporting a finished MP4. Local editing and export need no subscription; bring your own model, or run a free one on your own machine.",
+    officialWebsite: "https://yetsyai.vercel.app",
     primaryCta: { label: "Download for Mac", href: "https://yetsyai.vercel.app/download" },
     secondaryCta: { label: "View on GitHub", href: "https://github.com/Adarsh-9182/yetsyai" },
     wash: "from-emerald-100 via-green-100 to-zinc-200 dark:from-emerald-950 dark:via-green-950 dark:to-zinc-900",

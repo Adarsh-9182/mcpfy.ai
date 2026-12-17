@@ -54,7 +54,7 @@ export function ProductPage({
             <p className="max-w-2xl text-balance text-base text-muted-foreground md:text-lg">
               {page.subtitle}
             </p>
-            <div className="flex flex-col items-center gap-3 sm:flex-row">
+            <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
               <ShimmerButton asChild>
                 <Link href={page.primaryCta.href}>{page.primaryCta.label}</Link>
               </ShimmerButton>
@@ -64,6 +64,14 @@ export function ProductPage({
               >
                 {page.secondaryCta.label}
               </Link>
+              {page.officialWebsite && (
+                <Link
+                  href={page.officialWebsite}
+                  className="inline-flex h-[50px] items-center justify-center rounded-full border bg-background px-6 text-[15px] font-medium transition-colors hover:bg-accent"
+                >
+                  Official website
+                </Link>
+              )}
             </div>
           </div>
         </div>

@@ -68,7 +68,6 @@ export function TemplateGallery() {
         ) : (
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {filtered.map((t) => {
-              const external = t.repo ?? t.live;
               return (
                 <div
                   key={t.name}
@@ -100,23 +99,25 @@ export function TemplateGallery() {
                       </span>
                     ))}
                   </div>
-                  <div className="mt-5 flex items-center gap-2 border-t pt-4">
-                    {external && (
+                  <div className="mt-5 flex flex-wrap items-center gap-2 border-t pt-4">
+                    {t.live && (
                       <Link
-                        href={external}
+                        href={t.live}
                         target="_blank"
                         rel="noreferrer"
                         className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
                       >
-                        {t.repo ? (
-                          <>
-                            <GithubIcon className="size-3.5" /> Source
-                          </>
-                        ) : (
-                          <>
-                            <ArrowUpRight className="size-3.5" /> Live
-                          </>
-                        )}
+                        <ArrowUpRight className="size-3.5" /> Live
+                      </Link>
+                    )}
+                    {t.repo && (
+                      <Link
+                        href={t.repo}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+                      >
+                        <GithubIcon className="size-3.5" /> Source
                       </Link>
                     )}
                     <Link
